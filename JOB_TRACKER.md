@@ -3,52 +3,33 @@
 > **백엔드 5~7년차 이직공고**를 자동으로 수집하여 정리합니다.
 >
 > - 실행 스케줄: 매일 **12:00 / 18:00 (KST)** (GitHub Actions)
-> - 마지막 업데이트: `2026-12-02 05:33:05 KST`
-> - 전체 공고 수: **305건**
+> - 마지막 업데이트: `2026-12-02 15:44:51 KST`
+> - 전체 공고 수: **187건**
 
 ---
 
 ## 🆕 New (최근 추가)
 
-> 이번 실행에서 **173건**의 신규 공고가 발견되었습니다.
-> (상위 20건만 표시)
+> 이번 실행에서 **2건**의 신규 공고가 발견되었습니다.
 
 | DateFound | Source | Company | Title | Level | Location | Link |
 |-----------|--------|---------|-------|-------|----------|------|
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] 일본어 애니메이션 번역 PM (한국어-일본어) (계약직)모집 부서Corporate모집 분야통번역모집 경력경력근로 조건계약모집 기간2026.11.17 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 삼성SDS | 경력사원 채용(소장품관리 및 전시행정) - 경력 | 5-7년 | 삼성문화재단 | [링크](https://www.samsungcareers.com/#none) |
-| 2026-12-01 | saramin | (주)리드넘버 | [리드넘버]JAVA 백엔드 개발자 채용 (신입 기준 최대 3,800) - 신입·경력 | 5-7년 | 서울구로구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55584956&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)마크애니 | [경력] 백엔드 개발자 (Java/Spring) 채용 - 경력 3~7년 | 5-7년 | 서울중구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55530927&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 네이트커뮤니케이션즈(주) | Nate 서비스 Java 백엔드 개발/운영 채용 (경력) - 경력5년↑ | 5-7년 | 서울중구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55710613&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)씨에스피아이 | [정규직] Vue.Js/React/Java 프론트 및 백엔드 개발자 상시 채용 - 경력 6~11년 | 5-7년 | 서울서초구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55678152&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | ㈜마린소프트 | 백엔드(JSP/JAVA기반) 경력 개발자 모집 - 경력 1~5년 | 5-7년 | 부산영도구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55481744&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)씨엔씨네트웍스 | [경력직 다수채용] Java 백엔드 개발자 모집 (과장~차장급) - 경력6년↑ | 5-7년 | 서울금천구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55554476&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 제이케이서치 주식회사 | [이커머스/핀테크 중견기업]  Java 백엔드 개발자(근무지: 판교) - 경력 3~12년 | 5-7년 | 경기성남시 분당구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55682640&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 송암시스콤(주) | Java 기반 백엔드/서버개발자 - 경력 5~15년 | 5-7년 | 전남광주나주시 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55466471&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)인투씨엔에스 | B2C 백엔드 개발자(Java/Spring Boot, 3~7년) - 경력 3~7년 | 5-7년 | 경기용인시 수지구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55478983&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)센트비 | Backend Team Lead (Go/Java) - 경력 6~20년 | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55502802&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)테나아이 | AI 서비스 백엔드(Java/Spring) 개발자 모집 (경력 7년 이상) - 경력7년↑ | 5-7년 | 경기성남시 분당구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55605208&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 우리에프아이에스(주) | [우리FIS] 26년 12월 개발 부문 경력 채용 - 경력 4~14년 | 5-7년 | 서울마포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718652&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)에이텐시스템 | [가족여가친화기업] 에이텐시스템 Java 웹개발자 경력 모집 - 신입·경력 | 5-7년 | 서울성동구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55210732&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 하마인포(주) | 국가정보자원관리원(대전광주대구)운영/유지보수/구축 인력모집 - 신입·경력 | 5-7년 | 대구동구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705064&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 쿠팡(주) | [쿠팡페이] Senior Backend Engineer(계약직) - 경력 5~12년 | 5-7년 | 서울광진구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55234567&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)인젠트 | JAVA개발자(연계개발) - 경력 3~15년 | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648849&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)드림어스컴퍼니 | 음악 서비스 백엔드 서버 개발자 채용 - 경력 3~8년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648583&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)드림어스컴퍼니 | 콘텐츠 플랫폼 백엔드 개발(3년 이상) - 경력 3~8년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648539&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
+| 2026-12-02 | wanted | 에스엠하이플러스 | 백엔드 엔지니어 (Back-end Engineer) - 경력 2~5년 | 5-7년 | 서울 서대문구 | [링크](https://www.wanted.co.kr/wd/401466) |
+| 2026-12-02 | wanted | 넥스트증권 | Backend Engineer(Internal Platform) - 경력 3년 이상 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/400001) |
 
 ---
 
 ## 📊 Backend 공고 분석
 
-> 전체 **305건**의 공고에서 언급된 기술 스택 빈도입니다.
+> 전체 **187건**의 공고에서 언급된 기술 스택 빈도입니다.
 
 ```
-  Java    ██████████ 16% (48건)
-  Spring  ███████ 11% (33건)
-  Redis   ████ 8% (23건)
-  AWS     ████ 7% (22건)
-  Kotlin  ████ 6% (19건)
-  그 외     ██████████████████████████████ 46% (141건)
+  Spring  █████ 15% (28건)
+  Java    █████ 13% (24건)
+  AWS     █████ 13% (24건)
+  Redis   █████ 13% (24건)
+  Kotlin  ████ 11% (21건)
+  그 외     ██████████████████████████████ 76% (143건)
 ```
 
 ---
@@ -57,308 +38,190 @@
 
 | DateFound | Source | Company | Title | Level | Location | Link |
 |-----------|--------|---------|-------|-------|----------|------|
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] 일본어 애니메이션 번역 PM (한국어-일본어) (계약직)모집 부서Corporate모집 분야통번역모집 경력경력근로 조건계약모집 기간2026.11.17 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 삼성SDS | 경력사원 채용(소장품관리 및 전시행정) - 경력 | 5-7년 | 삼성문화재단 | [링크](https://www.samsungcareers.com/#none) |
-| 2026-12-01 | saramin | (주)리드넘버 | [리드넘버]JAVA 백엔드 개발자 채용 (신입 기준 최대 3,800) - 신입·경력 | 5-7년 | 서울구로구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55584956&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)마크애니 | [경력] 백엔드 개발자 (Java/Spring) 채용 - 경력 3~7년 | 5-7년 | 서울중구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55530927&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 네이트커뮤니케이션즈(주) | Nate 서비스 Java 백엔드 개발/운영 채용 (경력) - 경력5년↑ | 5-7년 | 서울중구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55710613&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)씨에스피아이 | [정규직] Vue.Js/React/Java 프론트 및 백엔드 개발자 상시 채용 - 경력 6~11년 | 5-7년 | 서울서초구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55678152&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | ㈜마린소프트 | 백엔드(JSP/JAVA기반) 경력 개발자 모집 - 경력 1~5년 | 5-7년 | 부산영도구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55481744&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)씨엔씨네트웍스 | [경력직 다수채용] Java 백엔드 개발자 모집 (과장~차장급) - 경력6년↑ | 5-7년 | 서울금천구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55554476&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 제이케이서치 주식회사 | [이커머스/핀테크 중견기업]  Java 백엔드 개발자(근무지: 판교) - 경력 3~12년 | 5-7년 | 경기성남시 분당구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55682640&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 송암시스콤(주) | Java 기반 백엔드/서버개발자 - 경력 5~15년 | 5-7년 | 전남광주나주시 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55466471&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)인투씨엔에스 | B2C 백엔드 개발자(Java/Spring Boot, 3~7년) - 경력 3~7년 | 5-7년 | 경기용인시 수지구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55478983&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)센트비 | Backend Team Lead (Go/Java) - 경력 6~20년 | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55502802&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)테나아이 | AI 서비스 백엔드(Java/Spring) 개발자 모집 (경력 7년 이상) - 경력7년↑ | 5-7년 | 경기성남시 분당구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55605208&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 우리에프아이에스(주) | [우리FIS] 26년 12월 개발 부문 경력 채용 - 경력 4~14년 | 5-7년 | 서울마포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718652&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)에이텐시스템 | [가족여가친화기업] 에이텐시스템 Java 웹개발자 경력 모집 - 신입·경력 | 5-7년 | 서울성동구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55210732&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 하마인포(주) | 국가정보자원관리원(대전광주대구)운영/유지보수/구축 인력모집 - 신입·경력 | 5-7년 | 대구동구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705064&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 쿠팡(주) | [쿠팡페이] Senior Backend Engineer(계약직) - 경력 5~12년 | 5-7년 | 서울광진구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55234567&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)인젠트 | JAVA개발자(연계개발) - 경력 3~15년 | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648849&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)드림어스컴퍼니 | 음악 서비스 백엔드 서버 개발자 채용 - 경력 3~8년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648583&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)드림어스컴퍼니 | 콘텐츠 플랫폼 백엔드 개발(3년 이상) - 경력 3~8년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648539&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)씨제이메조미디어 | [CJ 그룹-CJ 메조미디어] 광고 플랫폼 서비스 기획/백엔드 개발 - 경력 3~12년 | 5-7년 | 서울중구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55672462&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)사이버다임 | DCS개발/운영지원본부 (신입/경력) 개발자 모집 - 신입·경력 | 5-7년 | 서울송파구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55364035&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)인피닉 | [인피닉] 연구소 풀스텍 개발자 채용 - 경력5년↑ | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55439420&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | ㈜토탈소프트뱅크 | AI·업무자동화 솔루션 개발자 모집 (신입) - 신입·경력 | 5-7년 | 부산해운대구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55208135&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)한컴이노스트림 | (한컴이노스트림) 솔루션 백엔드 개발자 채용 (2~10년) - 경력 2~10년 | 5-7년 | 경기성남시 분당구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55491782&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)비트플래닛 | [코스닥 상장사] 서울 근무 백엔드/웹개발 개발자 채용 - 경력 3~6년 | 5-7년 | 서울용산구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693281&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)비트플래닛 | [코스닥 상장사] 수원 백엔드/웹개발 개발자 채용 - 경력 3~6년 | 5-7년 | 경기수원시 장안구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693334&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 주식회사 벨로크 | 주식회사 벨로크 연구소 WEB/AI 개발자 충원(아이오브젝트팀) - 경력 3~12년 | 5-7년 | 서울금천구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55555891&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)퀸텟시스템즈 | [정규직] Java 경력 개발자 모집 - 경력 3~20년 | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55645208&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)디지털다임 | [디지털다임]  웹개발 운영업무 경력 채용 (5년 ~10년) - 경력 5~10년 | 5-7년 | 서울서초구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55653736&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)인터엑스 | [울산] SDF 백엔드 개발자 - 신입·경력 | 5-7년 | 울산중구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55715721&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 보림정보시스템(주) | JAVA 웹개발 시스템 유지보수(SM) 신입/경력 채용 - 신입·경력 | 5-7년 | 서울중구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55643106&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 티맵모빌리티(주) | Backend Engineer – 모빌리티 서비스 - 경력5년↑ | 5-7년 | 서울전체 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55666768&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | 티맵모빌리티(주) | Data Platform Engineer - 경력5년↑ | 5-7년 | 서울전체 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55666860&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)아이디정보시스템 | [대구]솔루션개발 개발자 채용[신입/경력사원] - 신입·경력 | 5-7년 | 대구수성구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55522356&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)위펀 | [CEO Staff] 풀스택 개발자 (JavaScript/TypeScript) - 경력5년↑ | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55372385&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)써로마인드 | [써로마인드] 풀스택 · 프론트엔드 · 백엔드 개발자 채용 - 경력5년↑ | 5-7년 | 서울관악구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55541327&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)와탭랩스 | 백엔드 개발자 - 경력 3~10년 | 5-7년 | 서울서초구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55570127&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)와이디엔에스 | [웹개발] 웹 개발자(Java, JSP) 경력자 모집(경력 3년 ~ 6년) - 경력 3~5년 | 5-7년 | 서울중구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55669898&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)와이톤 | 백엔드 개발자 채용 - 경력 2~7년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657685&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)아이알큐더스 | 백엔드/프론트엔드 개발자 (1년 이상 ~ 5년 이하) - 경력 1~5년 | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55606889&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)티윈 | 백엔드 개발자 채용 (상현역) - 경력 3~15년 | 5-7년 | 경기용인시 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55543788&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=06fa38e7-786a-4254-a9ce-a92f6cc678e1) |
-| 2026-12-01 | saramin | (주)티윈 | 백엔드 개발자 채용 (마곡역) - 경력 3~15년 | 5-7년 | 서울강서구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55543819&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | 스트라토 | 백엔드 개발자 경력 채용 - 경력5년↑ | 5-7년 | 서울서초구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55681104&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)유비즈 | [신입/경력] Smart Factory / MES 솔루션 개발자 및 PM - 신입·경력 | 5-7년 | 경기용인시 수지구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55525772&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)와이코퍼레이션 | (신입/경력) 웹 개발 및 유지보수 담당자 채용 (대구 혁신도시) - 신입·경력 | 5-7년 | 대구동구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55538027&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)시스너 | 스마트팩토리 사업부문 ( MES )개발자 (경력/신입) 채용 - 신입·경력 | 5-7년 | 경기안양시 동안구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55633152&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | 슈어테크 주식회사 | [홈슈어] 풀스택 개발자 (React·Spring Boot / 경력 3년 이상) - 경력 3~10년 | 5-7년 | 서울광진구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55704775&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | 뉴럴체인엑스(주) | K-디지털트레이닝, 이어드림스쿨 출신 백엔드/AI 서비스 개발자 - 경력 1~6년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55688157&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | 주식회사 스마트코어 | 백엔드 개발자 공고[신입~경력 5년이하] - 신입·경력 | 5-7년 | 서울금천구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55619582&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)삼아인터내셔날 | [삼아인터내셔날] IT개발팀 백엔드 개발자 채용 - 경력5년↑ | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55689811&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)아이스크림미디어 | [(주)아이스크림미디어] 풀스택(백엔드/프론트엔드) AI 개발자 - 경력 4~10년 | 5-7년 | 경기성남시 분당구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55544628&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)한국네트웍스 | 그룹사 유통시스템 운영/개발 - 경력 5~10년 | 5-7년 | 경기전체 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55547446&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)키다리스튜디오 | [다우키움 계열사] 웹 프론트 개발자 (7년 이상) - 경력7년↑ | 5-7년 | 서울성동구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55717966&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)코리아인 | [국회의사당역/금융사] JAVA 기반 웹서비스 개발 및 운영자 모집 - 경력5년↑ | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55654158&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)데이터스트림즈 | 데이터 가상화 솔루션 개발자(Java) 경력직 채용 - 경력 1~7년 | 5-7년 | 경기성남시 분당구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718423&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)크레버스 | [크레버스] AX Planning Team 백엔드엔지니어 정규직 - 경력 3~10년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55531671&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)오상헬스케어 | [오상헬스케어] 의료기기 SW/HW 개발자 채용 (경력) - 경력 3~10년 | 5-7년 | 경기안양시 동안구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55457347&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)한맥기술 | 한맥가족 기술개발센터 인증서비스 개발자(경력직) 채용 - 경력5년↑ | 5-7년 | 서울송파구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55520550&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | 엔에이치엔케이씨피 | [NHN KCP] 결제 서비스 백엔드 API 개발 담당 - 경력 5~8년 | 5-7년 | 서울구로구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55610493&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | 퍼솔코리아(유) | [외국계선사] 해운 비즈니스 계획 및 성과 Developer - 경력5년↑ | 5-7년 | 서울중구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55687802&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)디오 | (주)디오 AX 플랫폼 백엔드 개발자 채용 - 경력7년↑ | 5-7년 | 서울강서구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55692877&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | 엔에이치엔(주) | [NHN waplat] 와플랫 서비스 백엔드 개발 - 경력 3~10년 | 5-7년 | 경기성남시 분당구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55416633&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)미니게이트 | [미니게이트] 미래기술연구소 프론트엔드 풀스텍 개발자 모집 - 경력 7~15년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55547434&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)솔트룩스 | [솔트룩스] 클라우드 백엔드 개발자 채용(경력 5년 이상) - 경력5년↑ | 5-7년 | 서울송파구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55451936&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)골드앤에스 | [시원스쿨] 백엔드(Back-End) 개발자 채용 - 경력 5~10년 | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55543219&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)키다리스튜디오 | [다우키움 계열사] 백엔드 개발자 (6년 이상) - 경력6년↑ | 5-7년 | 서울성동구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55583153&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)키다리스튜디오 | [다우키움 계열사] 사내 정산 시스템 백엔드 개발자 (5년 이상) - 경력7년↑ | 5-7년 | 서울성동구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55677027&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)커리어케어 | 글로벌 해운사 운항/비용관리 솔루션 개발자 - 경력 5~14년 | 5-7년 | 서울송파구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55714364&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | 웹투게더(주) | [Java/Spring/Vue]애플리케이션 아키텍트(AA) 경력 채용(정규직) - 경력 5~15년 | 5-7년 | 서울구로구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55341835&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)네비웍스 | 웹 어플리케이션 개발자 - 경력 1~10년 | 5-7년 | 경기전체 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55485311&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | 이도에코원(주) | 이도에스테이트 IT사업팀 백엔드 / 웹 개발 채용 (단기계약직) - 경력7년↑ | 5-7년 | 서울중구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55478627&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)다이퀘스트 | [다이퀘스트] AI 서비스 백엔드 개발자 - 경력5년↑ | 5-7년 | 서울송파구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55524496&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | ㈜모빌씨앤씨 | 모바일 어플리케이션 서버 개발자 채용(경력직) - 경력 3~10년 | 5-7년 | 서울종로구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55530896&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)사이버이메지네이션 | [사이버이메지네이션] 프로그램 개발자 모집 ( Java 등 ) - 경력 1~10년 | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55591932&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)바이브컴퍼니 | 응용SW개발자 (경력 5년 이상) 채용 - 경력5년↑ | 5-7년 | 세종특별자치시 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55659619&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)다이퀘스트 | [다이퀘스트] AICC 솔루션 유지보수 엔지니어 (챗봇/콜봇/TA) - 경력5년↑ | 5-7년 | 서울구로구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55716502&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | 씨앤토트(주) | 소프트웨어 개발자 / AI 개발 / 솔루션 개발자 모집 (경력) - 경력 7~10년 | 5-7년 | 서울서초구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55261628&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | 패스트레인(여신티켓) | 백엔드 개발자 - 경력 7~13년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55496314&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)미소정보기술 | [미소정보기술] JAVA, Python 및 인공지능(AI) 플랫폼 개발자 - 경력 5~20년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55500935&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)한컴위드 | [한컴위드] 통합인증 및 보안 솔루션 개발자 (경력) - 경력5년↑ | 5-7년 | 경기성남시 분당구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55670505&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)네트콤 | 경력 JAVA 개발자 모집(KT 파견근무) - 경력 3~10년 | 5-7년 | 서울서초구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55720014&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=d4faa3a2-2ba5-4f70-928f-6dd16ccf6b7f) |
-| 2026-12-01 | saramin | (주)포스텍 | [경력] AI 응용 S/W개발자 및 기술영업직 모집 - 경력 3~15년 | 5-7년 | 경남창원시 성산구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55273226&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)파인원커뮤니케이션즈 | [파인원커뮤니케이션즈]Back-end 경력 개발자 채용 - 경력5년↑ | 5-7년 | 서울금천구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55493721&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)사람인에이치에스 | [코스닥상장 / IT기업] IoT 개발팀  AI 플랫폼·Agent 개발자 - 경력7년↑ | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55599107&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)사람인에이치에스 | [계열사/정규직] 공공 SI 프로젝트 (AA) 개발자 채용 - 경력5년↑ | 5-7년 | 서울동작구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55682851&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)아티언스 | [AX팀] AI 서비스 개발자 - 경력 3~5년 | 5-7년 | 서울마포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55563430&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)엣지크로스 | AIoT 서비스 Backend Developer - 경력 3~10년 | 5-7년 | 서울금천구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55563390&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)코보시스 | 서버 개발자 - 경력 3~15년 | 5-7년 | 서울송파구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55467347&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 주식회사 도브러너 | [도브러너] Data Engineer - 경력 3~5년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55352659&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)엔투엠 | 경력 AI 에이전트 & 웹 풀스택 개발자 채용 - 경력5년↑ | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55415001&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)엔터인 | Web ERP 개발자 (Java/Spring) 신입·주니어 모집 - 경력 2~5년 | 5-7년 | 대구수성구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55342908&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)핀다 | [핀다] 백엔드 엔지니어 - 경력 4~8년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55542241&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)클라비 | 클라비 기술연구소 Backend 경력직 채용 공고 - 경력5년↑ | 5-7년 | 서울송파구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55583993&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)파워인포텍 | Java·Spring / React 개발자 모집 (경력) - 경력5년↑ | 5-7년 | 서울금천구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55590449&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 보림정보시스템(주) | 웹개발(7년이상) 시스템 유지보수 경력직 채용 - 경력 7~10년 | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55645523&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 티맵모빌리티(주) | Client Engineer (Android) - 경력5년↑ | 5-7년 | 서울전체 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55666568&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)아이서티 | (주)아이서티 JAVA웹개발자(경력직) 채용 - 경력5년↑ | 5-7년 | 서울성동구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693137&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 넥스트증권(주) | Backend Engineer(Platform) - 경력5년↑ | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55685735&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)아이젝스 | [경력] 백엔드 / 프론트엔드 개발자 채용 공고 - 경력5년↑ | 5-7년 | 서울금천구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55707755&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 한솔코에버(주) | [한솔코에버] (Java/Vue3) MES/ERP/WMS 개발 - 경력5년↑ | 5-7년 | 서울금천구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55233810&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | NICE인프라(주) | NICE인프라(주) 솔루션개발실 백엔드개발자 경력채용 - 경력 5~10년 | 5-7년 | 서울마포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55626799&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)유니코써치 | 서비스 운영·유지보수 개발 / 모빌리티 대구.경북지역사업자 - 경력 3~9년 | 5-7년 | 대구동구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55620229&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)위즈베라 | 인증/보안 솔루션 프로젝트,기술지원,JAVA(JSP) 엔지니어 - 경력 3~7년 | 5-7년 | 서울성동구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55632308&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 디딤(주) | AI Agent / LLM 기반 개발자 경력 채용 - 경력 5~15년 | 5-7년 | 서울구로구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55505065&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 베스핀글로벌(주) | [베스핀글로벌] 풀스택 개발자(대리급) - 경력 3~8년 | 5-7년 | 서울서초구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55556354&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)모렌소프트 | [SM] 공공기관(지자체) 홈페이지 유지관리 및 운영 개발자 - 경력5년↑ | 5-7년 | 서울구로구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55577768&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 칵테일아이오(주) | [칵테일아이오] 백엔드/서버 개발자 (5~15년) - 경력 5~15년 | 5-7년 | 서울강서구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55622229&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 케이비드 주식회사 | 케이비드(주) AI 서비스 기획자 채용 - 경력 4~10년 | 5-7년 | 서울구로구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55645151&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 디딤(주) | 웹 개발 프로젝트 경력자 채용 - 경력7년↑ | 5-7년 | 경기의왕시 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55691896&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)위펀 | 백엔드 개발자 (경력 5년 이상) - 경력5년↑ | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55372288&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)위펀 | AI Native QA 엔지니어 (테스트자동화/품질관리) - 경력5년↑ | 5-7년 | 서울강남구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55372370&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 위프로커넥티드서비시즈인크 | [위프로커넥티드서비시즈인크] Talent Pool - Software Engineer - 경력 3~15년 | 5-7년 | 경기성남시 분당구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55585725&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)바이트사이즈 | [팔란티어 사업]온톨로지·지식그래프 데이터 모델링 - 경력 3~7년 | 5-7년 | 부산전체 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55583490&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)써로마인드 | (주)써로마인드 개발자 채용 Backend Developer - 경력5년↑ | 5-7년 | 서울관악구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55607164&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)엑셈 | Java 개발자 (1년 이상) - 경력 2~5년 | 5-7년 | 서울강서구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55628716&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)엔플럭스 | Java 풀스택 개발자 (경력 5년 이상) 채용공고 - 경력5년↑ | 5-7년 | 경기성남시 분당구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55402707&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | 서울거래(주) | 백엔드 시니어 개발자 채용 - 경력 4~20년 | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55585340&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)한국이크레딧테크놀로지 | [SI개발] 증권 업무 개발자 모집(우리투자증권) - 경력 5~16년 | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55630393&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)티씨씨아이엔에스 | [TCCINS] 사내 AI 업무 플랫폼 개발 경력 채용 - 경력 5~10년 | 5-7년 | 서울중구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55649488&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)글로벌머니익스프레스 | [GME/핀테크] B2B 서버개발 - 경력5년↑ | 5-7년 | 서울영등포구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55670120&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | saramin | (주)로드맵 | (주)로드맵 풀스택 개발자 경력 채용 공고 - 경력 3~7년 | 5-7년 | 경기안양시 만안구 | [링크](https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55689782&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=31026e1b-c407-42cb-a68a-b172c8b476c0) |
-| 2026-12-01 | wanted | 로버스(RoversInc.) | 솔루션 개발자 (AI 농업 솔루션·백엔드) - 경력 0년 이상 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/401250) |
-| 2026-12-01 | wanted | 큐픽스 | 백엔드 엔지니어(AWS, Ruby, API, AI) - 경력 4~15년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/401152) |
-| 2026-12-01 | wanted | 야나두 | [야핏무브] 풀스택 개발자(Java/Kotlin) - 경력 7~10년 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/401081) |
-| 2026-12-01 | wanted | 비큐에이아이 | AI엔지니어 - LLM검색·RAG 백엔드 (5년 이상) - 경력 5~11년 | 5-7년 | 서울 중구 | [링크](https://www.wanted.co.kr/wd/400676) |
-| 2026-12-01 | wanted | 뤼튼테크놀로지스 | Backend Engineer (Platform팀) - 경력 3년 이상 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/400659) |
-| 2026-12-01 | wanted | 모젯(정오의데이트) | 백엔드 개발자 - 경력 3~8년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/400623) |
-| 2026-12-01 | wanted | 고위드 | Backend Engineer (백엔드 개발자) - 경력 3~8년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/400546) |
-| 2026-12-01 | wanted | 에스넷아이씨티 | [상암] 공공기관 IDC 서버 인프라 운영 엔지니어 - 경력 5년 이상 | 5-7년 | 서울 마포구 | [링크](https://www.wanted.co.kr/wd/400456) |
-| 2026-12-01 | wanted | 빌포스트 | JAVA 웹 개발자 - 경력 5년 이상 | 5-7년 | 서울 광진구 | [링크](https://www.wanted.co.kr/wd/400302) |
-| 2026-12-01 | wanted | 모라이(MORAI) | 디지털트윈·시뮬레이션 플랫폼 백엔드 개발자 (1년 계약직) - 경력 5년 이상 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/400225) |
-| 2026-12-01 | wanted | 청림인베스트 | 개발팀 - 백엔드 개발자 - 경력 4년 이상 | 5-7년 | 인천 연수구 | [링크](https://www.wanted.co.kr/wd/400223) |
-| 2026-12-01 | wanted | 넥스트증권 | Backend Engineer(Accounts & Transfers) - 경력 7년 이상 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/400210) |
-| 2026-12-01 | wanted | 넥스트증권 | Backend Engineer(Market Data & FEP) - 경력 7년 이상 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/400206) |
-| 2026-12-01 | wanted | 넥스트증권 | Backend Engineer(Platform) - 경력 5년 이상 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/400203) |
-| 2026-12-01 | wanted | 스마트푸드네트웍스 | 백엔드 개발자 - 경력 5년 이상 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/400148) |
-| 2026-12-01 | wanted | 롯데카드 | 서버 개발자 - 경력 3~8년 | 5-7년 | 서울 종로구 | [링크](https://www.wanted.co.kr/wd/400069) |
-| 2026-12-01 | wanted | 넥스트증권 | Backend Engineer(Trading) - 경력 7년 이상 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/400029) |
-| 2026-12-01 | wanted | 에이디지컴퍼니 | 숏폼 드라마 플랫폼 백엔드 개발자 - 경력 3~8년 | 5-7년 | 서울 용산구 | [링크](https://www.wanted.co.kr/wd/399859) |
-| 2026-12-01 | wanted | 지마켓 | 가격/혜택 Backend Engineer - 경력 0~7년 | 5-7년 | 서울 성동구 | [링크](https://www.wanted.co.kr/wd/399854) |
-| 2026-12-01 | wanted | 더스윙 | 백엔드 개발자 - 경력 3년 이상 | 5-7년 | 서울 종로구 | [링크](https://www.wanted.co.kr/wd/399664) |
-| 2026-12-01 | wanted | 두꺼비세상 | 아파트너 솔루션 백엔드 개발자 - 경력 3년 이상 | 5-7년 | 서울 구로구 | [링크](https://www.wanted.co.kr/wd/399642) |
-| 2026-12-01 | wanted | 두꺼비세상 | 아파트너 주차관제 시스템 백엔드 개발자 - 경력 2년 이상 | 5-7년 | 서울 구로구 | [링크](https://www.wanted.co.kr/wd/399631) |
-| 2026-12-01 | wanted | 트레드링스(Tradlinx) | Product Engineer (Backend) - 경력 7~12년 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/399577) |
-| 2026-12-01 | wanted | 크리에이츠 | 백엔드 개발자 - 경력 5~10년 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/399332) |
-| 2026-12-01 | wanted | 닥커넥트 | AI 엔지니어 (백엔드팀) - 경력 2~9년 | 5-7년 | 인천 연수구 | [링크](https://www.wanted.co.kr/wd/399298) |
-| 2026-12-01 | wanted | 소프트먼트 | QR오더 백엔드 개발자 (Java/Spring, 5년 이상) - 경력 5~10년 | 5-7년 | 서울 금천구 | [링크](https://www.wanted.co.kr/wd/399294) |
-| 2026-12-01 | wanted | 젭(zep) | 백엔드 테크 리드 - 경력 7~14년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/399204) |
-| 2026-12-01 | wanted | 브이투브이 | Product Engineer (Backend) - 경력 3~8년 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/399156) |
-| 2026-12-01 | wanted | 모요 | Backend Developer - 개통스쿼드 - 경력 3년 이상 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/399025) |
-| 2026-12-01 | wanted | 빌드잇 | Product Engineer (Backend/Frontend, 2년 이상/5년 이하) - 경력 2~5년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/398879) |
-| 2026-12-01 | wanted | 스파크펫 | [Knollo] 백엔드 개발자 (Java/Spring) - 경력 3~7년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/398521) |
-| 2026-12-01 | wanted | 인플루디오 | 백엔드 엔지니어 (3~5년) - 경력 3~5년 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/398382) |
-| 2026-12-01 | wanted | 마키나락스 | [CS] Backend Engineer - Runway SM (계약직/서울) - 경력 3년 이상 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/398254) |
-| 2026-12-01 | wanted | 퀀타리움 | Backend Product Engineer (AI-Native) - 경력 3년 이상 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/398101) |
-| 2026-12-01 | wanted | 다음 | Daum 포털 백엔드 엔지니어 - 콘텐츠 피딩 - 경력 4~10년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/397915) |
-| 2026-12-01 | wanted | 다음 | Daum 포털 백엔드 엔지니어 - 다음채널 - 경력 4~10년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/397914) |
-| 2026-12-01 | wanted | 다음 | Daum 포털 백엔드 엔지니어 - 버티컬 섹션 - 경력 4~10년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/397913) |
-| 2026-12-01 | wanted | 다음 | Daum 포털 백엔드 엔지니어 - 회원 플랫폼 - 경력 4~10년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/397912) |
-| 2026-12-01 | wanted | 델(Dell) | Technical Support Engineer – Dell Server, Storage - 경력 6년 이상 | 5-7년 | 서울 | [링크](https://www.wanted.co.kr/wd/397858) |
-| 2026-12-01 | wanted | 니우스엔 | AI 교육 플랫폼 시니어 백엔드 클라우드 엔지니어 - 경력 7년 이상 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/397823) |
-| 2026-12-01 | wanted | 어니스트에이아이 | Forward Deployed Engineer, Backend - 경력 3~10년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/397790) |
-| 2026-12-01 | wanted | 에어스메디컬 | Onprem Backend Engineer - 경력 3~15년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/397766) |
-| 2026-12-01 | wanted | 페르소나에이아이 | 서버 운용 관리 및 인프라 엔지니어 - 경력 1~8년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/397501) |
-| 2026-12-01 | wanted | 라이너(Liner) | Backend Engineer(Platform) - 경력 5년 이상 | 5-7년 | 서울 마포구 | [링크](https://www.wanted.co.kr/wd/397481) |
-| 2026-12-01 | wanted | 쉐어잇 | Backend 개발자 - 경력 5~10년 | 5-7년 | 서울 성동구 | [링크](https://www.wanted.co.kr/wd/397413) |
-| 2026-12-01 | wanted | 크라우드웍스 | Document AI Engineer (Backend) - 경력 1년 이상 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/396871) |
-| 2026-12-01 | wanted | 빌리지베이비 | 육아 플랫폼 재택유연근무 병행 베이비빌리 백엔드 개발자 (NestJS·TypeScript) - 경력 2~5년 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/396855) |
-| 2026-12-01 | wanted | 위시스트 | [스니핏] 백엔드 개발자 - 경력 0~5년 | 5-7년 | 서울 관악구 | [링크](https://www.wanted.co.kr/wd/396734) |
-| 2026-12-01 | wanted | 아치서울 | 백엔드 시니어 개발자 - 경력 7~12년 | 5-7년 | 서울 성동구 | [링크](https://www.wanted.co.kr/wd/396662) |
-| 2026-12-01 | wanted | 아이지넷(보닥) | [보닥] JAVA Backend Engineer (6~8년) - 경력 6~8년 | 5-7년 | 서울 송파구 | [링크](https://www.wanted.co.kr/wd/396527) |
-| 2026-12-01 | wanted | 어스얼라이언스 | 백엔드 엔지니어 (3년 이상) - 경력 3~8년 | 5-7년 | 서울 마포구 | [링크](https://www.wanted.co.kr/wd/396518) |
-| 2026-12-01 | greetinghr | 카카오페이 | [계약직] 임원비서 - 경력 3년 이상 | 5-7년 | 스탭 | [링크](https://kakaopay.career.greetinghr.com/ko/o/240240) |
-| 2026-12-01 | greetinghr | 카카오페이 | [계약직] 사업 담당자 - 가맹점 운영 - 경력 1년 이상 | 5-7년 | 비즈니스 | [링크](https://kakaopay.career.greetinghr.com/ko/o/240505) |
-| 2026-12-01 | greetinghr | 카카오페이 | [스테이블코인] 프로덕트 매니저 - 스테이블코인 & 월렛 프로덕트 - 경력 3년 이상 | 5-7년 | 프로덕트 | [링크](https://kakaopay.career.greetinghr.com/ko/o/206749) |
-| 2026-12-01 | greetinghr | 카카오페이 | 프로덕트 매니저 - 결제 서비스 (시니어) - 경력 10년 이상 | 5-7년 | 프로덕트 | [링크](https://kakaopay.career.greetinghr.com/ko/o/230058) |
-| 2026-12-01 | greetinghr | 카카오페이 | [계약직] 마케터 - 온라인 결제 마케팅 및 채널 운영 - 신입 | 5-7년 | 마케팅 | [링크](https://kakaopay.career.greetinghr.com/ko/o/246143) |
-| 2026-12-01 | greetinghr | 카카오페이 | 프로덕트 매니저 - 자산 서비스 - 경력 3년 이상 | 5-7년 | 프로덕트 | [링크](https://kakaopay.career.greetinghr.com/ko/o/245823) |
-| 2026-12-01 | greetinghr | 카카오페이 | [계약직] 사업 담당자 - 광고 운영 - 신입 | 5-7년 | 비즈니스 | [링크](https://kakaopay.career.greetinghr.com/ko/o/245821) |
-| 2026-12-01 | greetinghr | 카카오페이 | [어시스턴트] 광고 운영 지원 - 신입 | 5-7년 | 신입 | [링크](https://kakaopay.career.greetinghr.com/ko/o/245107) |
-| 2026-12-01 | greetinghr | 카카오페이 | 프로덕트 매니저 - CS챗봇 & 에이전트 기획/운영 - 경력 2년 이상 | 5-7년 | 프로덕트 | [링크](https://kakaopay.career.greetinghr.com/ko/o/244167) |
-| 2026-12-01 | greetinghr | 카카오페이 | 프로덕트 매니저 - 보험 플랫폼 서비스 - 경력 2년 이상 | 5-7년 | 프로덕트 | [링크](https://kakaopay.career.greetinghr.com/ko/o/244099) |
-| 2026-12-01 | greetinghr | 카카오페이 | DevOps 엔지니어 - 클러스터 구축/운영 & CICD 파이프라인 개발/운영 - 경력 5년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/243571) |
-| 2026-12-01 | greetinghr | 카카오페이 | IT 예산 관리 담당자 - 경력 3년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/243552) |
-| 2026-12-01 | greetinghr | 카카오페이 | TPM (Technical Project Manager) - 경력 6년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/243545) |
-| 2026-12-01 | greetinghr | 카카오페이 | 컴플라이언스 담당자 - 준법지원 & 내부통제 - 경력 3년 이상 | 5-7년 | 스탭 | [링크](https://kakaopay.career.greetinghr.com/ko/o/243349) |
-| 2026-12-01 | greetinghr | 카카오페이 | [계약직] 퍼포먼스 디자이너 - 경력 1년 이상 | 5-7년 | 디자인 | [링크](https://kakaopay.career.greetinghr.com/ko/o/243086) |
-| 2026-12-01 | greetinghr | 카카오페이 | 별도 회계 담당자 - 신입 | 5-7년 | 스탭 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239566) |
-| 2026-12-01 | greetinghr | 카카오페이 | 그로스 마케터 - 대출 서비스 - 경력 5년 이상 | 5-7년 | 마케팅 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239428) |
-| 2026-12-01 | greetinghr | 카카오페이 | 컴플라이언스 담당자 - 개인(신용)정보 내부통제 - 경력 3년 이상 | 5-7년 | 스탭 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239384) |
-| 2026-12-01 | greetinghr | 카카오페이 | 사업 기획 및 제휴 담당자 - 페이카드/내 카드 머니 연결 서비스 - 경력 3년 이상 | 5-7년 | 비즈니스 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239376) |
-| 2026-12-01 | greetinghr | 카카오페이 | IT 자체감사 담당자 - 경력 5년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239250) |
-| 2026-12-01 | greetinghr | 카카오페이 | UX/UI 디자이너 - 서비스 디자인 - 경력 3년 이상 | 5-7년 | 디자인 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239234) |
-| 2026-12-01 | greetinghr | 카카오페이 | 프로덕트 엔지니어 - 사내 생산성 플랫폼 - 경력 7년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/236554) |
-| 2026-12-01 | greetinghr | 카카오페이 | 서버 개발자 - 데이터 플랫폼 - 신입 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/235177) |
-| 2026-12-01 | greetinghr | 카카오페이 | 데이터 기획자 - 데이터 거버넌스 정책/시스템 - 경력 7년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/234824) |
-| 2026-12-01 | greetinghr | 카카오페이 | 마케터 - 데이터 마케팅 전략/실행 - 경력 3년 이상 | 5-7년 | 마케팅 | [링크](https://kakaopay.career.greetinghr.com/ko/o/234354) |
-| 2026-12-01 | greetinghr | 카카오페이 | 사업 담당자 - 해외 온라인 결제 - 경력 2년 이상 | 5-7년 | 비즈니스 | [링크](https://kakaopay.career.greetinghr.com/ko/o/228948) |
-| 2026-12-01 | greetinghr | 카카오페이 | 서버 개발자 - 시니어/미성년 사용자 전용 서비스 - 경력 5년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/228860) |
-| 2026-12-01 | greetinghr | 카카오페이 | 데이터 엔지니어 - 데이터 플랫폼 - 신입 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/214480) |
-| 2026-12-01 | greetinghr | 카카오페이 | 인재 pool - 디자인 - 경력 무관 | 5-7년 | 경력 무관 | [링크](https://kakaopay.career.greetinghr.com/ko/o/103676) |
-| 2026-12-01 | greetinghr | 카카오페이 | 인재 pool - 비즈니스 - 경력 무관 | 5-7년 | 경력 무관 | [링크](https://kakaopay.career.greetinghr.com/ko/o/103675) |
-| 2026-12-01 | greetinghr | 카카오페이 | 인재 pool - 기술 - 경력 무관 | 5-7년 | 경력 무관 | [링크](https://kakaopay.career.greetinghr.com/ko/o/103674) |
-| 2026-12-01 | greetinghr | 카카오페이 | 인재 pool - 스탭 - 경력 무관 | 5-7년 | 경력 무관 | [링크](https://kakaopay.career.greetinghr.com/ko/o/103673) |
-| 2026-12-01 | greetinghr | 카카오페이 | 인재 pool - 프로덕트 - 경력 무관 | 5-7년 | 경력 무관 | [링크](https://kakaopay.career.greetinghr.com/ko/o/93966) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | 자율주행 AI 엔지니어 (R&D) - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/205613) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | 자율주행 AI Perception 엔지니어 (R&D) - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/225964) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | 자율주행 SLAM 엔지니어 (R&D) - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/205618) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | 자율주행 시스템 엔지니어 (R&D) - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/230974) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | 머신러닝 research scientist (R&D) - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/148119) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | [Contract] Recruiter - 경력 3년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/240856) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | [Contract] 서비스 운영 기획자 - 경력 3년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/246409) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | [Assistant] DeepAI팀 인턴십 프로그램 - 경력 무관 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/246227) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | [Contract] 인테리어 시설 담당자 - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/246126) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | [Assistant] T주차사업기획파트 업무 보조 - 경력 무관 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/243993) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | [Assistant] 라스트마일사업팀 업무 보조 - 경력 무관 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/243986) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | 규제법무 변호사 - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/243726) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | [Assistant] 안전보건센터 업무 보조 - 경력 무관 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/243516) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | 보안운영 시니어 엔지니어 - 경력 10년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/243388) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | 정보보호 관리체계 및 컴플라이언스 담당자 - 경력 8년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/242043) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | 백엔드 개발자(공간정보 시스템 개발) - 경력 무관 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/236791) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | 백엔드 개발자(내비 서비스) - 경력 3년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/236686) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | [Contract] 자율주행 HW 테크니션 - 경력 3년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/227958) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | 기업법무 변호사 - 경력 3~10년 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/202734) |
-| 2026-12-01 | greetinghr | 카카오모빌리티 | QA 엔지니어 - 경력 2년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/187114) |
-| 2026-12-01 | playwright | 카카오 | Multimodal LLM Research Engineer (경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14402?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
-| 2026-12-01 | playwright | 카카오 | Data Scientist (경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14324?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
-| 2026-12-01 | playwright | 카카오 | AI Research Engineer (Search & Agent) (경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14519?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
-| 2026-12-01 | playwright | 카카오 | Data Analytics Engineer (경력)영입마감일영입종료시근무지직군 태그#기타회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14276?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
-| 2026-12-01 | playwright | 카카오 | Foundation Model Research Engineer_인턴영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형인턴 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14593?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
-| 2026-12-01 | playwright | 카카오 | Multimodal LLM Application Research Engineer_인턴영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형인턴 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14595?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
-| 2026-12-01 | playwright | 카카오 | 생성형 모델 Research Engineer (Post-training) (신입/경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14581?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
-| 2026-12-01 | playwright | 카카오 | LLM Research Engineer (Post-training) (신입/경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14558?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
-| 2026-12-01 | playwright | 카카오 | LLM Research Engineer (Pre-training) (신입/경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14559?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
-| 2026-12-01 | playwright | 네이버 | [NAVER] N배송 물류 전문가 집중 영입모집 부서Service & Business모집 분야Business Development 외모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.31 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [NAVER] N배송 물류 거점 전략/센터 구축 (리더급)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.31 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [NAVER] N배송 셀러 영업/성장 전략 (리더급)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.31 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [NAVER] N배송 주문/배송 플랫폼 기획 (리더급)모집 부서Service & Business모집 분야Product Development모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.31 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | NAVER Global Internship, Summer 2027모집 부서Tech 외모집 분야공통 외모집 경력신입근로 조건인턴모집 기간2026.11.13 ~ 2027.01.18 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [NAVER] 네이버 사내 부속의원 방사선사 (계약)모집 부서Corporate모집 분야Health Care모집 경력경력근로 조건계약모집 기간2026.11.24 ~ 2026.12.08 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [NAVER] 네이버쇼핑 부문별 운영 담당자 (계약) - 쇼핑 영업 지원(AMD) 부문모집 부서Service & Business모집 분야Business Development모집 경력무관근로 조건계약모집 기간2026.10.23 ~ 2026.12.31 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [NAVER] AI 콘텐츠 제작 및 기획 (계약)모집 부서Design모집 분야Visual Comm. & Brand Design모집 경력경력근로 조건계약모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [NAVER Cloud] 클라우드 비즈니스 영업/파트너 지원 (계약)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건계약모집 기간2026.11.16 ~ 2026.12.02 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] byUs Product Lead (경력)모집 부서Service & Business모집 분야Product Development모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] Jr. IT Ops Engineer (경력)모집 부서Tech모집 분야Security모집 경력경력근로 조건정규모집 기간2026.11.16 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] Localization Specialist – 태국어 번역 품질 연구개발 (계약직)모집 부서Corporate모집 분야통번역모집 경력무관근로 조건계약모집 기간2026.11.26 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] 애니메이션 일본어 QA 담당 (계약직)모집 부서Corporate모집 분야통번역모집 경력무관근로 조건계약모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 AI Researcher모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건정규모집 기간2026.11.25 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건정규모집 기간2026.11.25 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] KR Webtoon 퍼포먼스 마케터 (체험형 인턴)모집 부서Service & Business모집 분야Business Development모집 경력신입근로 조건인턴모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] KR Webtoon 콘텐츠 마케터 (체험형 인턴)모집 부서Service & Business모집 분야Business Development모집 경력신입근로 조건인턴모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 백엔드 서버 개발 (Backend Software Development)모집 부서Tech모집 분야Backend모집 경력신입근로 조건정규모집 기간2026.11.16 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [SNOW] 사업개발 및 제휴사업 지원 (계약직)모집 부서Service & Business모집 분야Business Development모집 경력무관근로 조건계약모집 기간2026.11.19 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [SNOW] 브라질 컨텐츠 마케터 (계약직)모집 부서Service & Business모집 분야공통모집 경력무관근로 조건계약모집 기간2026.11.05 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] FR Webtoon 영상 디자이너 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.25 ~ 2026.12.08 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] 프랑스 웹툰 마케팅 지원 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.25 ~ 2026.12.08 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] 웹툰 2D 모션 그래픽, PV 영상 디자이너 (체험형 인턴)모집 부서Design모집 분야Visual Comm. & Brand Design모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)모집 부서Tech모집 분야AI/ML모집 경력경력근로 조건정규모집 기간2026.11.26 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] IT Ops Engineer (경력)모집 부서Tech모집 분야Security모집 경력경력근로 조건정규모집 기간2026.11.26 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] 일본 콘텐츠 그로스 매니저 (경력)모집 부서Service & Business모집 분야Content Development모집 경력경력근로 조건정규모집 기간2026.11.19 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] FR Platform Growth Manager (경력)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.11.18 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] Recruiting Assistant (계약직)모집 부서Corporate모집 분야Human Resources모집 경력경력근로 조건계약모집 기간2026.11.23 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버 | [네이버웹툰] 일본어 Localization PM (한국어-일본어) (계약직)모집 부서Corporate모집 분야통번역모집 경력경력근로 조건계약모집 기간2026.11.17 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버클라우드 | [NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)모집 부서Tech모집 분야Data Center Engineering모집 경력경력근로 조건정규모집 기간2026.11.30 ~ 2026.12.16 | 5-7년 |  | [링크](https://recruit.navercloudcorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버클라우드 | [NAVER Cloud] 클라우드 비즈니스 영업/파트너 지원 (계약)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건계약모집 기간2026.11.16 ~ 2026.12.02 | 5-7년 |  | [링크](https://recruit.navercloudcorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버클라우드 | [NAVER Cloud] 음성 AI 기술 연구 (체험형 인턴)모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.navercloudcorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버클라우드 | [NAVER Cloud] 대만 LINE WORKS 현지화 및 사업 지원 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.navercloudcorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버클라우드 | [NAVER Cloud] AI 클라우드 포털 서비스 기획 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.navercloudcorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)모집 부서Tech모집 분야AI/ML모집 경력경력근로 조건정규모집 기간2026.11.26 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] IT Ops Engineer (경력)모집 부서Tech모집 분야Security모집 경력경력근로 조건정규모집 기간2026.11.26 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] byUs Product Lead (경력)모집 부서Service & Business모집 분야Product Development모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] 일본 콘텐츠 그로스 매니저 (경력)모집 부서Service & Business모집 분야Content Development모집 경력경력근로 조건정규모집 기간2026.11.19 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] FR Platform Growth Manager (경력)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.11.18 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] Jr. IT Ops Engineer (경력)모집 부서Tech모집 분야Security모집 경력경력근로 조건정규모집 기간2026.11.16 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] Localization Specialist – 태국어 번역 품질 연구개발 (계약직)모집 부서Corporate모집 분야통번역모집 경력무관근로 조건계약모집 기간2026.11.26 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] Recruiting Assistant (계약직)모집 부서Corporate모집 분야Human Resources모집 경력경력근로 조건계약모집 기간2026.11.23 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] 애니메이션 일본어 QA 담당 (계약직)모집 부서Corporate모집 분야통번역모집 경력무관근로 조건계약모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] 일본어 Localization PM (한국어-일본어) (계약직)모집 부서Corporate모집 분야통번역모집 경력경력근로 조건계약모집 기간2026.11.17 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] 일본어 애니메이션 번역 PM (한국어-일본어) (계약직)모집 부서Corporate모집 분야통번역모집 경력경력근로 조건계약모집 기간2026.11.17 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] Cuts Make 기획 (체험형 인턴)모집 부서Service & Business모집 분야Product Development모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] FR Webtoon 영상 디자이너 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.25 ~ 2026.12.08 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] 프랑스 웹툰 마케팅 지원 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.25 ~ 2026.12.08 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 AI Researcher모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건정규모집 기간2026.11.25 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건정규모집 기간2026.11.25 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] 글로벌웹툰 콘텐츠 기획/운영 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.24 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] AI Engineer (체험형 인턴)모집 부서Service & Business모집 분야Product Development모집 경력신입근로 조건인턴모집 기간2026.11.20 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] KR Webtoon 퍼포먼스 마케터 (체험형 인턴)모집 부서Service & Business모집 분야Business Development모집 경력신입근로 조건인턴모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] 웹툰 2D 모션 그래픽, PV 영상 디자이너 (체험형 인턴)모집 부서Design모집 분야Visual Comm. & Brand Design모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [네이버웹툰] KR Webtoon 콘텐츠 마케터 (체험형 인턴)모집 부서Service & Business모집 분야Business Development모집 경력신입근로 조건인턴모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 백엔드 서버 개발 (Backend Software Development)모집 부서Tech모집 분야Backend모집 경력신입근로 조건정규모집 기간2026.11.16 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | 네이버웹툰(유) 경력 경영지원 직군 인재Pool모집 부서Corporate모집 분야재무기획 외모집 경력경력근로 조건정규모집 기간상시모집 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | 네이버웹툰(유) 경력 디자인 직군 인재Pool모집 부서Design모집 분야Product Design 외모집 경력경력근로 조건정규모집 기간상시모집 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | 네이버웹툰(유) 경력 콘텐츠/서비스/사업 직군 인재Pool모집 부서Service & Business 외모집 분야Content Development 외모집 경력경력근로 조건정규모집 기간상시모집 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 네이버웹툰 | 네이버웹툰(유) 경력 개발자 인재 Pool모집 부서Tech모집 분야Backend 외모집 경력경력근로 조건정규모집 기간상시모집 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
-| 2026-12-01 | playwright | 삼성SDS | 경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) - 경력 | 5-7년 | 삼성생명 | [링크](https://www.samsungcareers.com/#none) |
-| 2026-12-01 | playwright | 삼성SDS | 경력사원 채용(보건관리, 외국인 안전관리) - 경력 | 5-7년 | 삼성중공업 | [링크](https://www.samsungcareers.com/#none) |
-| 2026-12-01 | playwright | 삼성SDS | 경력사원 채용(개인정보보호, AI·IT보안) - 경력 | 5-7년 | 삼성문화재단 | [링크](https://www.samsungcareers.com/#none) |
-| 2026-12-01 | playwright | 삼성SDS | 경력사원 채용(브랜드마케팅, 퍼포먼스마케팅, 패션디자이너, Buying MD, 홀서비스) - 경력 | 5-7년 | 삼성물산 패션부문 | [링크](https://www.samsungcareers.com/#none) |
-| 2026-12-01 | playwright | 삼성SDS | 경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전) - 경력 | 5-7년 | 삼성디스플레이 | [링크](https://www.samsungcareers.com/#none) |
-| 2026-12-01 | playwright | 롯데이노베이트 | Recruit | 5-7년 |  | [링크](https://www.lotteinnovate.com/ko/recruit/careers) |
-| 2026-12-01 | playwright | 롯데이노베이트 | 채용공고 | 5-7년 |  | [링크](https://www.lotteinnovate.com/ko/recruit/careers) |
-| 2026-12-01 | playwright | 롯데이노베이트 | 채용절차 | 5-7년 |  | [링크](https://www.lotteinnovate.com/ko/recruit/careers/hr) |
-| 2026-12-01 | playwright | 롯데이노베이트 | 직무소개 | 5-7년 |  | [링크](https://www.lotteinnovate.com/ko/recruit/careers/info) |
-| 2026-12-01 | playwright | 롯데이노베이트 | 인사제도 | 5-7년 |  | [링크](https://www.lotteinnovate.com/ko/recruit/careers/pms) |
+| 2026-12-02 | wanted | 에스엠하이플러스 | 백엔드 엔지니어 (Back-end Engineer) - 경력 2~5년 | 5-7년 | 서울 서대문구 | [링크](https://www.wanted.co.kr/wd/401466) |
+| 2026-12-02 | wanted | 넥스트증권 | Backend Engineer(Internal Platform) - 경력 3년 이상 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/400001) |
+| 2026-12-02 | greetinghr | 카카오페이 | [계약직] 임원비서 - 경력 3년 이상 | 5-7년 | 스탭 | [링크](https://kakaopay.career.greetinghr.com/ko/o/240240) |
+| 2026-12-02 | greetinghr | 카카오페이 | [계약직] 사업 담당자 - 가맹점 운영 - 경력 1년 이상 | 5-7년 | 비즈니스 | [링크](https://kakaopay.career.greetinghr.com/ko/o/240505) |
+| 2026-12-02 | greetinghr | 카카오페이 | [스테이블코인] 프로덕트 매니저 - 스테이블코인 & 월렛 프로덕트 - 경력 3년 이상 | 5-7년 | 프로덕트 | [링크](https://kakaopay.career.greetinghr.com/ko/o/206749) |
+| 2026-12-02 | greetinghr | 카카오페이 | 프로덕트 매니저 - 결제 서비스 (시니어) - 경력 10년 이상 | 5-7년 | 프로덕트 | [링크](https://kakaopay.career.greetinghr.com/ko/o/230058) |
+| 2026-12-02 | greetinghr | 카카오페이 | [계약직] 마케터 - 온라인 결제 마케팅 및 채널 운영 - 신입 | 5-7년 | 마케팅 | [링크](https://kakaopay.career.greetinghr.com/ko/o/246143) |
+| 2026-12-02 | greetinghr | 카카오페이 | 프로덕트 매니저 - 자산 서비스 - 경력 3년 이상 | 5-7년 | 프로덕트 | [링크](https://kakaopay.career.greetinghr.com/ko/o/245823) |
+| 2026-12-02 | greetinghr | 카카오페이 | [계약직] 사업 담당자 - 광고 운영 - 신입 | 5-7년 | 비즈니스 | [링크](https://kakaopay.career.greetinghr.com/ko/o/245821) |
+| 2026-12-02 | greetinghr | 카카오페이 | [어시스턴트] 광고 운영 지원 - 신입 | 5-7년 | 신입 | [링크](https://kakaopay.career.greetinghr.com/ko/o/245107) |
+| 2026-12-02 | greetinghr | 카카오페이 | 프로덕트 매니저 - CS챗봇 & 에이전트 기획/운영 - 경력 2년 이상 | 5-7년 | 프로덕트 | [링크](https://kakaopay.career.greetinghr.com/ko/o/244167) |
+| 2026-12-02 | greetinghr | 카카오페이 | 프로덕트 매니저 - 보험 플랫폼 서비스 - 경력 2년 이상 | 5-7년 | 프로덕트 | [링크](https://kakaopay.career.greetinghr.com/ko/o/244099) |
+| 2026-12-02 | greetinghr | 카카오페이 | DevOps 엔지니어 - 클러스터 구축/운영 & CICD 파이프라인 개발/운영 - 경력 5년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/243571) |
+| 2026-12-02 | greetinghr | 카카오페이 | IT 예산 관리 담당자 - 경력 3년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/243552) |
+| 2026-12-02 | greetinghr | 카카오페이 | TPM (Technical Project Manager) - 경력 6년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/243545) |
+| 2026-12-02 | greetinghr | 카카오페이 | 컴플라이언스 담당자 - 준법지원 & 내부통제 - 경력 3년 이상 | 5-7년 | 스탭 | [링크](https://kakaopay.career.greetinghr.com/ko/o/243349) |
+| 2026-12-02 | greetinghr | 카카오페이 | [계약직] 퍼포먼스 디자이너 - 경력 1년 이상 | 5-7년 | 디자인 | [링크](https://kakaopay.career.greetinghr.com/ko/o/243086) |
+| 2026-12-02 | greetinghr | 카카오페이 | 별도 회계 담당자 - 신입 | 5-7년 | 스탭 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239566) |
+| 2026-12-02 | greetinghr | 카카오페이 | 그로스 마케터 - 대출 서비스 - 경력 5년 이상 | 5-7년 | 마케팅 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239428) |
+| 2026-12-02 | greetinghr | 카카오페이 | 컴플라이언스 담당자 - 개인(신용)정보 내부통제 - 경력 3년 이상 | 5-7년 | 스탭 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239384) |
+| 2026-12-02 | greetinghr | 카카오페이 | 사업 기획 및 제휴 담당자 - 페이카드/내 카드 머니 연결 서비스 - 경력 3년 이상 | 5-7년 | 비즈니스 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239376) |
+| 2026-12-02 | greetinghr | 카카오페이 | IT 자체감사 담당자 - 경력 5년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239250) |
+| 2026-12-02 | greetinghr | 카카오페이 | UX/UI 디자이너 - 서비스 디자인 - 경력 3년 이상 | 5-7년 | 디자인 | [링크](https://kakaopay.career.greetinghr.com/ko/o/239234) |
+| 2026-12-02 | greetinghr | 카카오페이 | 프로덕트 엔지니어 - 사내 생산성 플랫폼 - 경력 7년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/236554) |
+| 2026-12-02 | greetinghr | 카카오페이 | 서버 개발자 - 데이터 플랫폼 - 신입 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/235177) |
+| 2026-12-02 | greetinghr | 카카오페이 | 데이터 기획자 - 데이터 거버넌스 정책/시스템 - 경력 7년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/234824) |
+| 2026-12-02 | greetinghr | 카카오페이 | 마케터 - 데이터 마케팅 전략/실행 - 경력 3년 이상 | 5-7년 | 마케팅 | [링크](https://kakaopay.career.greetinghr.com/ko/o/234354) |
+| 2026-12-02 | greetinghr | 카카오페이 | 사업 담당자 - 해외 온라인 결제 - 경력 2년 이상 | 5-7년 | 비즈니스 | [링크](https://kakaopay.career.greetinghr.com/ko/o/228948) |
+| 2026-12-02 | greetinghr | 카카오페이 | 서버 개발자 - 시니어/미성년 사용자 전용 서비스 - 경력 5년 이상 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/228860) |
+| 2026-12-02 | greetinghr | 카카오페이 | 데이터 엔지니어 - 데이터 플랫폼 - 신입 | 5-7년 | 기술 | [링크](https://kakaopay.career.greetinghr.com/ko/o/214480) |
+| 2026-12-02 | greetinghr | 카카오페이 | 인재 pool - 디자인 - 경력 무관 | 5-7년 | 경력 무관 | [링크](https://kakaopay.career.greetinghr.com/ko/o/103676) |
+| 2026-12-02 | greetinghr | 카카오페이 | 인재 pool - 비즈니스 - 경력 무관 | 5-7년 | 경력 무관 | [링크](https://kakaopay.career.greetinghr.com/ko/o/103675) |
+| 2026-12-02 | greetinghr | 카카오페이 | 인재 pool - 기술 - 경력 무관 | 5-7년 | 경력 무관 | [링크](https://kakaopay.career.greetinghr.com/ko/o/103674) |
+| 2026-12-02 | greetinghr | 카카오페이 | 인재 pool - 스탭 - 경력 무관 | 5-7년 | 경력 무관 | [링크](https://kakaopay.career.greetinghr.com/ko/o/103673) |
+| 2026-12-02 | greetinghr | 카카오페이 | 인재 pool - 프로덕트 - 경력 무관 | 5-7년 | 경력 무관 | [링크](https://kakaopay.career.greetinghr.com/ko/o/93966) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | 자율주행 AI 엔지니어 (R&D) - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/205613) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | 자율주행 AI Perception 엔지니어 (R&D) - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/225964) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | 자율주행 SLAM 엔지니어 (R&D) - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/205618) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | 자율주행 시스템 엔지니어 (R&D) - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/230974) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | 머신러닝 research scientist (R&D) - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/148119) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | [Contract] Recruiter - 경력 3년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/240856) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | [Contract] 서비스 운영 기획자 - 경력 3년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/246409) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | [Assistant] DeepAI팀 인턴십 프로그램 - 경력 무관 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/246227) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | [Contract] 인테리어 시설 담당자 - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/246126) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | [Assistant] T주차사업기획파트 업무 보조 - 경력 무관 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/243993) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | [Assistant] 라스트마일사업팀 업무 보조 - 경력 무관 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/243986) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | 규제법무 변호사 - 경력 5년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/243726) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | [Assistant] 안전보건센터 업무 보조 - 경력 무관 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/243516) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | 보안운영 시니어 엔지니어 - 경력 10년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/243388) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | 정보보호 관리체계 및 컴플라이언스 담당자 - 경력 8년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/242043) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | 백엔드 개발자(공간정보 시스템 개발) - 경력 무관 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/236791) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | 백엔드 개발자(내비 서비스) - 경력 3년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/236686) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | [Contract] 자율주행 HW 테크니션 - 경력 3년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/227958) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | 기업법무 변호사 - 경력 3~10년 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/202734) |
+| 2026-12-02 | greetinghr | 카카오모빌리티 | QA 엔지니어 - 경력 2년 이상 | 5-7년 | 수시채용 | [링크](https://kakaomobility.career.greetinghr.com/ko/o/187114) |
+| 2026-12-02 | playwright | 카카오 | Multimodal LLM Research Engineer (경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14402?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
+| 2026-12-02 | playwright | 카카오 | Data Scientist (경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14324?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
+| 2026-12-02 | playwright | 카카오 | AI Research Engineer (Search & Agent) (경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14519?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
+| 2026-12-02 | playwright | 카카오 | Data Analytics Engineer (경력)영입마감일영입종료시근무지직군 태그#기타회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14276?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
+| 2026-12-02 | playwright | 카카오 | Foundation Model Research Engineer_인턴영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형인턴 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14593?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
+| 2026-12-02 | playwright | 카카오 | Multimodal LLM Application Research Engineer_인턴영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형인턴 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14595?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
+| 2026-12-02 | playwright | 카카오 | 생성형 모델 Research Engineer (Post-training) (신입/경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14581?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
+| 2026-12-02 | playwright | 카카오 | LLM Research Engineer (Post-training) (신입/경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14558?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
+| 2026-12-02 | playwright | 카카오 | LLM Research Engineer (Pre-training) (신입/경력)영입마감일영입종료시근무지직군 태그#Algorithm/ML회사정보카카오직원유형정규직 | 5-7년 |  | [링크](https://careers.kakao.com/jobs/P-14559?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) |
+| 2026-12-02 | playwright | 네이버 | [NAVER] N배송 물류 전문가 집중 영입모집 부서Service & Business모집 분야Business Development 외모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.31 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [NAVER] N배송 물류 거점 전략/센터 구축 (리더급)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.31 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [NAVER] N배송 셀러 영업/성장 전략 (리더급)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.31 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [NAVER] N배송 주문/배송 플랫폼 기획 (리더급)모집 부서Service & Business모집 분야Product Development모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.31 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | NAVER Global Internship, Summer 2027모집 부서Tech 외모집 분야공통 외모집 경력신입근로 조건인턴모집 기간2026.11.13 ~ 2027.01.18 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [NAVER] 네이버 사내 부속의원 방사선사 (계약)모집 부서Corporate모집 분야Health Care모집 경력경력근로 조건계약모집 기간2026.11.24 ~ 2026.12.08 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [NAVER] 네이버쇼핑 부문별 운영 담당자 (계약) - 쇼핑 영업 지원(AMD) 부문모집 부서Service & Business모집 분야Business Development모집 경력무관근로 조건계약모집 기간2026.10.23 ~ 2026.12.31 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [NAVER] AI 콘텐츠 제작 및 기획 (계약)모집 부서Design모집 분야Visual Comm. & Brand Design모집 경력경력근로 조건계약모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [NAVER Cloud] 클라우드 비즈니스 영업/파트너 지원 (계약)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건계약모집 기간2026.11.16 ~ 2026.12.02 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] byUs Product Lead (경력)모집 부서Service & Business모집 분야Product Development모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] Jr. IT Ops Engineer (경력)모집 부서Tech모집 분야Security모집 경력경력근로 조건정규모집 기간2026.11.16 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] Localization Specialist – 태국어 번역 품질 연구개발 (계약직)모집 부서Corporate모집 분야통번역모집 경력무관근로 조건계약모집 기간2026.11.26 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] 애니메이션 일본어 QA 담당 (계약직)모집 부서Corporate모집 분야통번역모집 경력무관근로 조건계약모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 AI Researcher모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건정규모집 기간2026.11.25 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건정규모집 기간2026.11.25 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] KR Webtoon 퍼포먼스 마케터 (체험형 인턴)모집 부서Service & Business모집 분야Business Development모집 경력신입근로 조건인턴모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] KR Webtoon 콘텐츠 마케터 (체험형 인턴)모집 부서Service & Business모집 분야Business Development모집 경력신입근로 조건인턴모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 백엔드 서버 개발 (Backend Software Development)모집 부서Tech모집 분야Backend모집 경력신입근로 조건정규모집 기간2026.11.16 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [SNOW] 사업개발 및 제휴사업 지원 (계약직)모집 부서Service & Business모집 분야Business Development모집 경력무관근로 조건계약모집 기간2026.11.19 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [SNOW] 브라질 컨텐츠 마케터 (계약직)모집 부서Service & Business모집 분야공통모집 경력무관근로 조건계약모집 기간2026.11.05 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] FR Webtoon 영상 디자이너 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.25 ~ 2026.12.08 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] 프랑스 웹툰 마케팅 지원 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.25 ~ 2026.12.08 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] 웹툰 2D 모션 그래픽, PV 영상 디자이너 (체험형 인턴)모집 부서Design모집 분야Visual Comm. & Brand Design모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)모집 부서Tech모집 분야AI/ML모집 경력경력근로 조건정규모집 기간2026.11.26 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] IT Ops Engineer (경력)모집 부서Tech모집 분야Security모집 경력경력근로 조건정규모집 기간2026.11.26 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] 일본 콘텐츠 그로스 매니저 (경력)모집 부서Service & Business모집 분야Content Development모집 경력경력근로 조건정규모집 기간2026.11.19 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] FR Platform Growth Manager (경력)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.11.18 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] Recruiting Assistant (계약직)모집 부서Corporate모집 분야Human Resources모집 경력경력근로 조건계약모집 기간2026.11.23 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] 일본어 Localization PM (한국어-일본어) (계약직)모집 부서Corporate모집 분야통번역모집 경력경력근로 조건계약모집 기간2026.11.17 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버 | [네이버웹툰] 일본어 애니메이션 번역 PM (한국어-일본어) (계약직)모집 부서Corporate모집 분야통번역모집 경력경력근로 조건계약모집 기간2026.11.17 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.navercorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버클라우드 | [NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)모집 부서Tech모집 분야Data Center Engineering모집 경력경력근로 조건정규모집 기간2026.11.30 ~ 2026.12.16 | 5-7년 |  | [링크](https://recruit.navercloudcorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버클라우드 | [NAVER Cloud] 클라우드 비즈니스 영업/파트너 지원 (계약)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건계약모집 기간2026.11.16 ~ 2026.12.02 | 5-7년 |  | [링크](https://recruit.navercloudcorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버클라우드 | [NAVER Cloud] 음성 AI 기술 연구 (체험형 인턴)모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.navercloudcorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버클라우드 | [NAVER Cloud] 대만 LINE WORKS 현지화 및 사업 지원 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.navercloudcorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버클라우드 | [NAVER Cloud] AI 클라우드 포털 서비스 기획 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.navercloudcorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)모집 부서Tech모집 분야AI/ML모집 경력경력근로 조건정규모집 기간2026.11.26 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] IT Ops Engineer (경력)모집 부서Tech모집 분야Security모집 경력경력근로 조건정규모집 기간2026.11.26 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] byUs Product Lead (경력)모집 부서Service & Business모집 분야Product Development모집 경력경력근로 조건정규모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] 일본 콘텐츠 그로스 매니저 (경력)모집 부서Service & Business모집 분야Content Development모집 경력경력근로 조건정규모집 기간2026.11.19 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] FR Platform Growth Manager (경력)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.11.18 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] Jr. IT Ops Engineer (경력)모집 부서Tech모집 분야Security모집 경력경력근로 조건정규모집 기간2026.11.16 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] Localization Specialist – 태국어 번역 품질 연구개발 (계약직)모집 부서Corporate모집 분야통번역모집 경력무관근로 조건계약모집 기간2026.11.26 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] Recruiting Assistant (계약직)모집 부서Corporate모집 분야Human Resources모집 경력경력근로 조건계약모집 기간2026.11.23 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] 애니메이션 일본어 QA 담당 (계약직)모집 부서Corporate모집 분야통번역모집 경력무관근로 조건계약모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] 일본어 Localization PM (한국어-일본어) (계약직)모집 부서Corporate모집 분야통번역모집 경력경력근로 조건계약모집 기간2026.11.17 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] 일본어 애니메이션 번역 PM (한국어-일본어) (계약직)모집 부서Corporate모집 분야통번역모집 경력경력근로 조건계약모집 기간2026.11.17 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] Cuts Make 기획 (체험형 인턴)모집 부서Service & Business모집 분야Product Development모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] FR Webtoon 영상 디자이너 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.25 ~ 2026.12.08 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] 프랑스 웹툰 마케팅 지원 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.25 ~ 2026.12.08 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 AI Researcher모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건정규모집 기간2026.11.25 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건정규모집 기간2026.11.25 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] 글로벌웹툰 콘텐츠 기획/운영 (체험형 인턴)모집 부서Service & Business모집 분야Content Development모집 경력신입근로 조건인턴모집 기간2026.11.24 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] AI Engineer (체험형 인턴)모집 부서Service & Business모집 분야Product Development모집 경력신입근로 조건인턴모집 기간2026.11.20 ~ 2026.12.13 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] KR Webtoon 퍼포먼스 마케터 (체험형 인턴)모집 부서Service & Business모집 분야Business Development모집 경력신입근로 조건인턴모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] 웹툰 2D 모션 그래픽, PV 영상 디자이너 (체험형 인턴)모집 부서Design모집 분야Visual Comm. & Brand Design모집 경력신입근로 조건인턴모집 기간2026.11.30 ~ 2026.12.09 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [네이버웹툰] KR Webtoon 콘텐츠 마케터 (체험형 인턴)모집 부서Service & Business모집 분야Business Development모집 경력신입근로 조건인턴모집 기간2026.11.23 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | [2027 상반기 채용연계형 인턴십] 네이버웹툰 백엔드 서버 개발 (Backend Software Development)모집 부서Tech모집 분야Backend모집 경력신입근로 조건정규모집 기간2026.11.16 ~ 2026.12.06 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | 네이버웹툰(유) 경력 경영지원 직군 인재Pool모집 부서Corporate모집 분야재무기획 외모집 경력경력근로 조건정규모집 기간상시모집 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | 네이버웹툰(유) 경력 디자인 직군 인재Pool모집 부서Design모집 분야Product Design 외모집 경력경력근로 조건정규모집 기간상시모집 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | 네이버웹툰(유) 경력 콘텐츠/서비스/사업 직군 인재Pool모집 부서Service & Business 외모집 분야Content Development 외모집 경력경력근로 조건정규모집 기간상시모집 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 네이버웹툰 | 네이버웹툰(유) 경력 개발자 인재 Pool모집 부서Tech모집 분야Backend 외모집 경력경력근로 조건정규모집 기간상시모집 | 5-7년 |  | [링크](https://recruit.webtoonscorp.com/rcrt/list.do#n) |
+| 2026-12-02 | playwright | 삼성SDS | 경력사원 채용(소장품관리 및 전시행정) - 경력 | 5-7년 | 삼성문화재단 | [링크](https://www.samsungcareers.com/#none) |
+| 2026-12-02 | playwright | 삼성SDS | 경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) - 경력 | 5-7년 | 삼성생명 | [링크](https://www.samsungcareers.com/#none) |
+| 2026-12-02 | playwright | 삼성SDS | 경력사원 채용(보건관리, 외국인 안전관리) - 경력 | 5-7년 | 삼성중공업 | [링크](https://www.samsungcareers.com/#none) |
+| 2026-12-02 | playwright | 삼성SDS | 경력사원 채용(개인정보보호, AI·IT보안) - 경력 | 5-7년 | 삼성문화재단 | [링크](https://www.samsungcareers.com/#none) |
+| 2026-12-02 | playwright | 삼성SDS | 경력사원 채용(브랜드마케팅, 퍼포먼스마케팅, 패션디자이너, Buying MD, 홀서비스) - 경력 | 5-7년 | 삼성물산 패션부문 | [링크](https://www.samsungcareers.com/#none) |
+| 2026-12-02 | playwright | 삼성SDS | 경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전) - 경력 | 5-7년 | 삼성디스플레이 | [링크](https://www.samsungcareers.com/#none) |
+| 2026-12-02 | playwright | 롯데이노베이트 | Recruit | 5-7년 |  | [링크](https://www.lotteinnovate.com/ko/recruit/careers) |
+| 2026-12-02 | playwright | 롯데이노베이트 | 채용공고 | 5-7년 |  | [링크](https://www.lotteinnovate.com/ko/recruit/careers) |
+| 2026-12-02 | playwright | 롯데이노베이트 | 채용절차 | 5-7년 |  | [링크](https://www.lotteinnovate.com/ko/recruit/careers/hr) |
+| 2026-12-02 | playwright | 롯데이노베이트 | 직무소개 | 5-7년 |  | [링크](https://www.lotteinnovate.com/ko/recruit/careers/info) |
+| 2026-12-02 | playwright | 롯데이노베이트 | 인사제도 | 5-7년 |  | [링크](https://www.lotteinnovate.com/ko/recruit/careers/pms) |
+| 2026-12-02 | wanted | 로버스(RoversInc.) | 솔루션 개발자 (AI 농업 솔루션·백엔드) - 경력 0년 이상 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/401250) |
+| 2026-12-02 | wanted | 큐픽스 | 백엔드 엔지니어(AWS, Ruby, API, AI) - 경력 4~15년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/401152) |
+| 2026-12-02 | wanted | 야나두 | [야핏무브] 풀스택 개발자(Java/Kotlin) - 경력 7~10년 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/401081) |
+| 2026-12-02 | wanted | 비큐에이아이 | AI엔지니어 - LLM검색·RAG 백엔드 (5년 이상) - 경력 5~11년 | 5-7년 | 서울 중구 | [링크](https://www.wanted.co.kr/wd/400676) |
+| 2026-12-02 | wanted | 뤼튼테크놀로지스 | Backend Engineer (Platform팀) - 경력 3년 이상 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/400659) |
+| 2026-12-02 | wanted | 모젯(정오의데이트) | 백엔드 개발자 - 경력 3~8년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/400623) |
+| 2026-12-02 | wanted | 고위드 | Backend Engineer (백엔드 개발자) - 경력 3~8년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/400546) |
+| 2026-12-02 | wanted | 에스넷아이씨티 | [상암] 공공기관 IDC 서버 인프라 운영 엔지니어 - 경력 5년 이상 | 5-7년 | 서울 마포구 | [링크](https://www.wanted.co.kr/wd/400456) |
+| 2026-12-02 | wanted | 빌포스트 | JAVA 웹 개발자 - 경력 5년 이상 | 5-7년 | 서울 광진구 | [링크](https://www.wanted.co.kr/wd/400302) |
+| 2026-12-02 | wanted | 모라이(MORAI) | 디지털트윈·시뮬레이션 플랫폼 백엔드 개발자 (1년 계약직) - 경력 5년 이상 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/400225) |
+| 2026-12-02 | wanted | 청림인베스트 | 개발팀 - 백엔드 개발자 - 경력 4년 이상 | 5-7년 | 인천 연수구 | [링크](https://www.wanted.co.kr/wd/400223) |
+| 2026-12-02 | wanted | 넥스트증권 | Backend Engineer(Accounts & Transfers) - 경력 7년 이상 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/400210) |
+| 2026-12-02 | wanted | 넥스트증권 | Backend Engineer(Market Data & FEP) - 경력 7년 이상 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/400206) |
+| 2026-12-02 | wanted | 넥스트증권 | Backend Engineer(Platform) - 경력 5년 이상 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/400203) |
+| 2026-12-02 | wanted | 스마트푸드네트웍스 | 백엔드 개발자 - 경력 5년 이상 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/400148) |
+| 2026-12-02 | wanted | 롯데카드 | 서버 개발자 - 경력 3~8년 | 5-7년 | 서울 종로구 | [링크](https://www.wanted.co.kr/wd/400069) |
+| 2026-12-02 | wanted | 넥스트증권 | Backend Engineer(Trading) - 경력 7년 이상 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/400029) |
+| 2026-12-02 | wanted | 에이디지컴퍼니 | 숏폼 드라마 플랫폼 백엔드 개발자 - 경력 3~8년 | 5-7년 | 서울 용산구 | [링크](https://www.wanted.co.kr/wd/399859) |
+| 2026-12-02 | wanted | 지마켓 | 가격/혜택 Backend Engineer - 경력 0~7년 | 5-7년 | 서울 성동구 | [링크](https://www.wanted.co.kr/wd/399854) |
+| 2026-12-02 | wanted | 더스윙 | 백엔드 개발자 - 경력 3년 이상 | 5-7년 | 서울 종로구 | [링크](https://www.wanted.co.kr/wd/399664) |
+| 2026-12-02 | wanted | 두꺼비세상 | 아파트너 솔루션 백엔드 개발자 - 경력 3년 이상 | 5-7년 | 서울 구로구 | [링크](https://www.wanted.co.kr/wd/399642) |
+| 2026-12-02 | wanted | 두꺼비세상 | 아파트너 주차관제 시스템 백엔드 개발자 - 경력 2년 이상 | 5-7년 | 서울 구로구 | [링크](https://www.wanted.co.kr/wd/399631) |
+| 2026-12-02 | wanted | 트레드링스(Tradlinx) | Product Engineer (Backend) - 경력 7~12년 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/399577) |
+| 2026-12-02 | wanted | 크리에이츠 | 백엔드 개발자 - 경력 5~10년 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/399332) |
+| 2026-12-02 | wanted | 닥커넥트 | AI 엔지니어 (백엔드팀) - 경력 2~9년 | 5-7년 | 인천 연수구 | [링크](https://www.wanted.co.kr/wd/399298) |
+| 2026-12-02 | wanted | 소프트먼트 | QR오더 백엔드 개발자 (Java/Spring, 5년 이상) - 경력 5~10년 | 5-7년 | 서울 금천구 | [링크](https://www.wanted.co.kr/wd/399294) |
+| 2026-12-02 | wanted | 젭(zep) | 백엔드 테크 리드 - 경력 7~14년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/399204) |
+| 2026-12-02 | wanted | 브이투브이 | Product Engineer (Backend) - 경력 3~8년 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/399156) |
+| 2026-12-02 | wanted | 모요 | Backend Developer - 개통스쿼드 - 경력 3년 이상 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/399025) |
+| 2026-12-02 | wanted | 빌드잇 | Product Engineer (Backend/Frontend, 2년 이상/5년 이하) - 경력 2~5년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/398879) |
+| 2026-12-02 | wanted | 스파크펫 | [Knollo] 백엔드 개발자 (Java/Spring) - 경력 3~7년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/398521) |
+| 2026-12-02 | wanted | 인플루디오 | 백엔드 엔지니어 (3~5년) - 경력 3~5년 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/398382) |
+| 2026-12-02 | wanted | 마키나락스 | [CS] Backend Engineer - Runway SM (계약직/서울) - 경력 3년 이상 | 5-7년 | 서울 서초구 | [링크](https://www.wanted.co.kr/wd/398254) |
+| 2026-12-02 | wanted | 퀀타리움 | Backend Product Engineer (AI-Native) - 경력 3년 이상 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/398101) |
+| 2026-12-02 | wanted | 다음 | Daum 포털 백엔드 엔지니어 - 콘텐츠 피딩 - 경력 4~10년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/397915) |
+| 2026-12-02 | wanted | 다음 | Daum 포털 백엔드 엔지니어 - 다음채널 - 경력 4~10년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/397914) |
+| 2026-12-02 | wanted | 다음 | Daum 포털 백엔드 엔지니어 - 버티컬 섹션 - 경력 4~10년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/397913) |
+| 2026-12-02 | wanted | 다음 | Daum 포털 백엔드 엔지니어 - 회원 플랫폼 - 경력 4~10년 | 5-7년 | 경기 성남시 | [링크](https://www.wanted.co.kr/wd/397912) |
+| 2026-12-02 | wanted | 델(Dell) | Technical Support Engineer – Dell Server, Storage - 경력 6년 이상 | 5-7년 | 서울 | [링크](https://www.wanted.co.kr/wd/397858) |
+| 2026-12-02 | wanted | 니우스엔 | AI 교육 플랫폼 시니어 백엔드 클라우드 엔지니어 - 경력 7년 이상 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/397823) |
+| 2026-12-02 | wanted | 어니스트에이아이 | Forward Deployed Engineer, Backend - 경력 3~10년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/397790) |
+| 2026-12-02 | wanted | 에어스메디컬 | Onprem Backend Engineer - 경력 3~15년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/397766) |
+| 2026-12-02 | wanted | 페르소나에이아이 | 서버 운용 관리 및 인프라 엔지니어 - 경력 1~8년 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/397501) |
+| 2026-12-02 | wanted | 라이너(Liner) | Backend Engineer(Platform) - 경력 5년 이상 | 5-7년 | 서울 마포구 | [링크](https://www.wanted.co.kr/wd/397481) |
+| 2026-12-02 | wanted | 쉐어잇 | Backend 개발자 - 경력 5~10년 | 5-7년 | 서울 성동구 | [링크](https://www.wanted.co.kr/wd/397413) |
+| 2026-12-02 | wanted | 크라우드웍스 | Document AI Engineer (Backend) - 경력 1년 이상 | 5-7년 | 서울 강남구 | [링크](https://www.wanted.co.kr/wd/396871) |
+| 2026-12-02 | wanted | 빌리지베이비 | 육아 플랫폼 재택유연근무 병행 베이비빌리 백엔드 개발자 (NestJS·TypeScript) - 경력 2~5년 | 5-7년 | 서울 영등포구 | [링크](https://www.wanted.co.kr/wd/396855) |
+| 2026-12-02 | wanted | 위시스트 | [스니핏] 백엔드 개발자 - 경력 0~5년 | 5-7년 | 서울 관악구 | [링크](https://www.wanted.co.kr/wd/396734) |
+| 2026-12-02 | wanted | 아치서울 | 백엔드 시니어 개발자 - 경력 7~12년 | 5-7년 | 서울 성동구 | [링크](https://www.wanted.co.kr/wd/396662) |
+| 2026-12-02 | wanted | 아이지넷(보닥) | [보닥] JAVA Backend Engineer (6~8년) - 경력 6~8년 | 5-7년 | 서울 송파구 | [링크](https://www.wanted.co.kr/wd/396527) |
+| 2026-12-02 | wanted | 어스얼라이언스 | 백엔드 엔지니어 (3년 이상) - 경력 3~8년 | 5-7년 | 서울 마포구 | [링크](https://www.wanted.co.kr/wd/396518) |
