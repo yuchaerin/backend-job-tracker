@@ -1,135 +1,14 @@
 [
   {
-    "source": "greetinghr",
-    "company": "카카오페이",
-    "title": "[어시스턴트] 해외 결제 마케팅 업무 지원 - 신입",
-    "level": "5-7년",
-    "location": "신입",
-    "url": "https://kakaopay.career.greetinghr.com/ko/o/247682",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "403ef1887c304fc9"
-  },
-  {
-    "source": "greetinghr",
-    "company": "카카오페이",
-    "title": "[어시스턴트] 브랜드 마케팅 업무 지원 - 신입",
-    "level": "5-7년",
-    "location": "신입",
-    "url": "https://kakaopay.career.greetinghr.com/ko/o/247651",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "e468cd5c0cc384fa"
-  },
-  {
-    "source": "greetinghr",
-    "company": "카카오페이",
-    "title": "[어시스턴트] 대출 서비스 운영 지원 - 신입",
-    "level": "5-7년",
-    "location": "신입",
-    "url": "https://kakaopay.career.greetinghr.com/ko/o/247585",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "9ef091bd36da74ee"
-  },
-  {
-    "source": "greetinghr",
-    "company": "카카오페이",
-    "title": "[어시스턴트] 굿딜 서비스 운영 지원 - 신입",
-    "level": "5-7년",
-    "location": "신입",
-    "url": "https://kakaopay.career.greetinghr.com/ko/o/247583",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "ba0e4bc8662a2cde"
-  },
-  {
-    "source": "playwright",
-    "company": "네이버",
-    "title": "[NAVER] AI 연구 엔지니어 (경력)모집 부서Tech모집 분야AI/ML모집 경력경력근로 조건정규모집 기간2026.12.07 ~ 2026.12.16",
-    "level": "5-7년",
-    "location": "",
-    "url": "https://recruit.navercorp.com/rcrt/list.do#n",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "40c513740be487ec"
-  },
-  {
-    "source": "playwright",
-    "company": "네이버",
-    "title": "[NAVER CLOUD] Recruiting Coordinator (계약)모집 부서Corporate모집 분야채용운영모집 경력무관근로 조건계약모집 기간2026.12.07 ~ 2026.12.20",
-    "level": "5-7년",
-    "location": "",
-    "url": "https://recruit.navercorp.com/rcrt/list.do#n",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "ff477df7b1826013"
-  },
-  {
-    "source": "playwright",
-    "company": "네이버",
-    "title": "[NAVER Cloud] AI Factory 사업개발 및 세일즈 (경력)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.12.07 ~ 2026.12.23",
-    "level": "5-7년",
-    "location": "",
-    "url": "https://recruit.navercorp.com/rcrt/list.do#n",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "aae06e284c81d98f"
-  },
-  {
-    "source": "playwright",
-    "company": "네이버클라우드",
-    "title": "[NAVER CLOUD] Recruiting Coordinator (계약)모집 부서Corporate모집 분야채용운영모집 경력무관근로 조건계약모집 기간2026.12.07 ~ 2026.12.20",
-    "level": "5-7년",
-    "location": "",
-    "url": "https://recruit.navercloudcorp.com/rcrt/list.do#n",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "0ef0dbb5687249a5"
-  },
-  {
-    "source": "playwright",
-    "company": "네이버클라우드",
-    "title": "[NAVER Cloud] AI Factory 사업개발 및 세일즈 (경력)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.12.07 ~ 2026.12.23",
-    "level": "5-7년",
-    "location": "",
-    "url": "https://recruit.navercloudcorp.com/rcrt/list.do#n",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "e611f40f1f6d4ab5"
-  },
-  {
-    "source": "playwright",
-    "company": "네이버클라우드",
-    "title": "[NAVER Cloud] B2B AI 모델 사업개발 (체험형 인턴)모집 부서Service & Business모집 분야Business Development모집 경력신입근로 조건인턴모집 기간2026.12.07 ~ 2026.12.16",
-    "level": "5-7년",
-    "location": "",
-    "url": "https://recruit.navercloudcorp.com/rcrt/list.do#n",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "9f61010fb9c98f3c"
-  },
-  {
-    "source": "playwright",
-    "company": "네이버클라우드",
-    "title": "[NAVER Cloud] 한국어 LLM Agent 평가 및 연구 (체험형 인턴)모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건인턴모집 기간2026.12.07 ~ 2026.12.16",
-    "level": "5-7년",
-    "location": "",
-    "url": "https://recruit.navercloudcorp.com/rcrt/list.do#n",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "c8dfdcbfcc53824c"
-  },
-  {
     "source": "saramin",
     "company": "(주)리드넘버",
     "title": "[리드넘버]JAVA 백엔드 개발자 채용 (신입 기준 최대 3,800) - 신입·경력",
     "level": "5-7년",
     "location": "서울구로구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55584956&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55584956&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "e1a87da4d8df54b0"
+    "unique_key": "7d2f9c2b9c48af52"
   },
   {
     "source": "saramin",
@@ -137,10 +16,10 @@
     "title": "[경력] 백엔드 개발자 (Java/Spring) 채용 - 경력 3~7년",
     "level": "5-7년",
     "location": "서울중구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55530927&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55530927&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "bc0fe23876d509e0"
+    "unique_key": "51240b060cdae4f1"
   },
   {
     "source": "saramin",
@@ -148,10 +27,10 @@
     "title": "Nate 서비스 Java 백엔드 개발/운영 채용 (경력) - 경력5년↑",
     "level": "5-7년",
     "location": "서울중구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55710613&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55710613&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "482504e77c98004b"
+    "unique_key": "20ab63d6b908b39e"
   },
   {
     "source": "saramin",
@@ -159,10 +38,10 @@
     "title": "[물류스타트업]Java/Spring Boot 기반 ERP 풀스택 [백엔드] - 경력 3~10년",
     "level": "5-7년",
     "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55765604&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55765604&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "0811a3cc20d683c0"
+    "unique_key": "662559e754173864"
   },
   {
     "source": "saramin",
@@ -170,10 +49,10 @@
     "title": "[정규직] Vue.Js/React/Java 프론트 및 백엔드 개발자 상시 채용 - 경력 6~11년",
     "level": "5-7년",
     "location": "서울서초구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55678152&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55678152&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "8de1c97b988a2380"
+    "unique_key": "eaf0797d390c52d5"
   },
   {
     "source": "saramin",
@@ -181,10 +60,10 @@
     "title": "[경력직 다수채용] Java 백엔드 개발자 모집 (과장~차장급) - 경력6년↑",
     "level": "5-7년",
     "location": "서울금천구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55554476&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55554476&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "3b39e2564a787861"
+    "unique_key": "589fde2c3b8ae60a"
   },
   {
     "source": "saramin",
@@ -192,10 +71,10 @@
     "title": "[이커머스/핀테크 중견기업]  Java 백엔드 개발자(근무지: 판교) - 경력 3~12년",
     "level": "5-7년",
     "location": "경기성남시 분당구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55682640&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55682640&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "6c9038af2b81bd09"
+    "unique_key": "fd7067021510922d"
   },
   {
     "source": "saramin",
@@ -203,10 +82,10 @@
     "title": "Java 기반 백엔드/서버개발자 - 경력 5~15년",
     "level": "5-7년",
     "location": "전남광주나주시",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55746571&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55746571&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "c7fdb89568977c71"
+    "unique_key": "25e69db8a1dc4d7a"
   },
   {
     "source": "saramin",
@@ -214,10 +93,10 @@
     "title": "AI 서비스 백엔드(Java/Spring) 개발자 모집 (경력 7년 이상) - 경력7년↑",
     "level": "5-7년",
     "location": "경기성남시 분당구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55605208&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55605208&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "e7242b5450564a65"
+    "unique_key": "e3ff324ff672790c"
   },
   {
     "source": "saramin",
@@ -225,10 +104,10 @@
     "title": "모빌리티 플랫폼·차량 관제 백엔드 개발자 (Kotlin/Java) - 경력 5~10년",
     "level": "5-7년",
     "location": "서울중구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55740270&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55740270&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "6c982d008298b910"
+    "unique_key": "9a957bbeb851ecc7"
   },
   {
     "source": "saramin",
@@ -236,10 +115,10 @@
     "title": "태경식품 IT 운영 및 기획 경력 모집 - 경력 5~12년",
     "level": "5-7년",
     "location": "경기군포시",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55755029&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55755029&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "38fc32c6e724b681"
+    "unique_key": "02317b63d9c7ab31"
   },
   {
     "source": "saramin",
@@ -247,10 +126,10 @@
     "title": "[지마켓] Backend Engineer - 신입·경력",
     "level": "5-7년",
     "location": "서울성동구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55747341&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55747341&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "6256b3203c3f0670"
+    "unique_key": "453cdbee0aa2e269"
   },
   {
     "source": "saramin",
@@ -258,21 +137,10 @@
     "title": "[코맥스] 연구소 서버개발 담당자 채용 - 경력 5~10년",
     "level": "5-7년",
     "location": "경기성남시 중원구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767528&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767528&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "da85b35e527db5d4"
-  },
-  {
-    "source": "saramin",
-    "company": "에스엠하이플러스(주)",
-    "title": "[SMHIPLUS] 백엔드 엔지니어 (Back-end Engineer) - 경력 2~5년",
-    "level": "5-7년",
-    "location": "서울서대문구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55732770&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "ffa31ce26870b6d5"
+    "unique_key": "ff18aa3fa8402233"
   },
   {
     "source": "saramin",
@@ -280,10 +148,10 @@
     "title": "에듀테크 플랫폼 개발직 채(경력, 팀원) - 경력 3~6년",
     "level": "5-7년",
     "location": "서울서초구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769178&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769178&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "24b11677b14bbd9f"
+    "unique_key": "4a7b1fcb33b71967"
   },
   {
     "source": "saramin",
@@ -291,10 +159,10 @@
     "title": "[가족여가친화기업]스마트오피스 솔루션 개발·운영 경력자 모집 - 경력 3~5년",
     "level": "5-7년",
     "location": "서울성동구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55771714&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55771714&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "3a78d623dc6f91d7"
+    "unique_key": "ea7dd850599cd6e7"
   },
   {
     "source": "saramin",
@@ -302,21 +170,10 @@
     "title": "[포스타입] 백엔드 엔지니어 신입/경력 채용 - 신입·경력",
     "level": "5-7년",
     "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55758040&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55758040&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "32dc08b68cf655c5"
-  },
-  {
-    "source": "saramin",
-    "company": "쿠팡(주)",
-    "title": "[쿠팡페이] Senior Backend Engineer(계약직) - 경력 5~12년",
-    "level": "5-7년",
-    "location": "서울광진구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55234567&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "ad4c611f43b0db69"
+    "unique_key": "fe3ebda130f5065e"
   },
   {
     "source": "saramin",
@@ -324,10 +181,10 @@
     "title": "JAVA개발자(연계개발) - 경력 3~15년",
     "level": "5-7년",
     "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648849&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648849&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "7f565a83c7354893"
+    "unique_key": "bcd64d505e36a5b4"
   },
   {
     "source": "saramin",
@@ -335,10 +192,10 @@
     "title": "[코지하우스] 프랜차이즈 본사 AI 프로그램 개발 경력직(계약직) - 경력5년↑",
     "level": "5-7년",
     "location": "부산해운대구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55758316&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55758316&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "46ada2f09cb56ee4"
+    "unique_key": "917d2d57c8bd218a"
   },
   {
     "source": "saramin",
@@ -346,21 +203,10 @@
     "title": "[CJ 그룹-CJ 메조미디어] 광고 플랫폼 서비스 기획/백엔드 개발 - 경력 3~12년",
     "level": "5-7년",
     "location": "서울중구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55672462&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55672462&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "6683991eca36ea42"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)사이버다임",
-    "title": "DCS개발/운영지원본부 (신입/경력) 개발자 모집 - 신입·경력",
-    "level": "5-7년",
-    "location": "서울송파구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55364035&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "d197a7dfd02ea459"
+    "unique_key": "189463a02006c1a6"
   },
   {
     "source": "saramin",
@@ -368,10 +214,21 @@
     "title": "[인피닉] 연구소 풀스텍 개발자 채용 - 경력5년↑",
     "level": "5-7년",
     "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55439420&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55439420&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "202fa556b17b1d53"
+    "unique_key": "fc75840e1f799ea3"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)사이버다임",
+    "title": "DCS개발/운영지원본부 (신입/경력) 개발자 모집 - 신입·경력",
+    "level": "5-7년",
+    "location": "서울송파구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55364035&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "6d2d6a4755bea7c2"
   },
   {
     "source": "saramin",
@@ -379,10 +236,10 @@
     "title": "DCS개발본부 (프로젝트 관리/리더) (경력) 모집 - 경력7년↑",
     "level": "5-7년",
     "location": "서울송파구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55729593&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55729593&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "1daa4bb9c82de665"
+    "unique_key": "cd9b42eedd32d011"
   },
   {
     "source": "saramin",
@@ -390,10 +247,10 @@
     "title": "[대웅그룹/idsTrust] 포털서비스 시니어 개발자 채용 - 경력 5~12년",
     "level": "5-7년",
     "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55754646&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55754646&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "e607cc211ca2ff28"
+    "unique_key": "a947a58e337226f6"
   },
   {
     "source": "saramin",
@@ -401,10 +258,10 @@
     "title": "(한컴이노스트림) 솔루션 백엔드 개발자 채용 (2~10년) - 경력 2~10년",
     "level": "5-7년",
     "location": "경기성남시 분당구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55491782&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55491782&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "8f6329110d9adec9"
+    "unique_key": "dea2c352bc164f27"
   },
   {
     "source": "saramin",
@@ -412,10 +269,10 @@
     "title": "[코스닥 상장사] 서울 근무 백엔드/웹개발 개발자 채용 - 경력 3~6년",
     "level": "5-7년",
     "location": "서울용산구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693281&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693281&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "8a169f8a5349903e"
+    "unique_key": "53dce90f25ebe62e"
   },
   {
     "source": "saramin",
@@ -423,10 +280,10 @@
     "title": "주식회사 벨로크 연구소 WEB/AI 개발자 충원(아이오브젝트팀) - 경력 3~12년",
     "level": "5-7년",
     "location": "서울금천구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55555891&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55555891&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "4a7f1eda9de8650d"
+    "unique_key": "69ada43affd1d0a6"
   },
   {
     "source": "saramin",
@@ -434,10 +291,10 @@
     "title": "[정규직] Java 경력 개발자 모집 - 경력 3~20년",
     "level": "5-7년",
     "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55645208&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55645208&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "ca25980a31ecdd6a"
+    "unique_key": "8f38b8d89855d176"
   },
   {
     "source": "saramin",
@@ -445,21 +302,32 @@
     "title": "[웹 개발자 경력 채용] React · Java(Spring Boot) - 경력 3~5년",
     "level": "5-7년",
     "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55733663&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55733663&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "b15350c71a42c5ea"
+    "unique_key": "a18909aa9ff48136"
   },
   {
     "source": "saramin",
     "company": "(주)디지털다임",
-    "title": "[디지털다임]  웹개발 운영업무 경력 채용 (5년 ~10년) - 경력 5~10년",
+    "title": "[디지털다임]  웹개발 운영업무 경력 채용 (3년 ~6년) - 경력 3~6년",
     "level": "5-7년",
     "location": "서울서초구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55653736&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55653736&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "c512bdceb3599a23"
+    "unique_key": "3ab420974875bda5"
+  },
+  {
+    "source": "saramin",
+    "company": "에스엠하이플러스(주)",
+    "title": "[SMHIPLUS] 백엔드 엔지니어 (Back-end Engineer) - 경력 2~5년",
+    "level": "5-7년",
+    "location": "서울서대문구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55732770&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "30ec6ef81e189457"
   },
   {
     "source": "saramin",
@@ -467,10 +335,10 @@
     "title": "서버 개발자 - 경력 3~15년",
     "level": "5-7년",
     "location": "서울송파구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55742017&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55742017&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "35478f30fe1fb341"
+    "unique_key": "5c610024933e0d7d"
   },
   {
     "source": "saramin",
@@ -478,10 +346,10 @@
     "title": "JAVA 웹개발 시스템 유지보수(SM) 신입/경력 채용 - 신입·경력",
     "level": "5-7년",
     "location": "서울중구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55643106&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55643106&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "7686951e61c55b65"
+    "unique_key": "20ed47f75820a520"
   },
   {
     "source": "saramin",
@@ -489,10 +357,10 @@
     "title": "Backend Engineer – 모빌리티 서비스 - 경력5년↑",
     "level": "5-7년",
     "location": "서울전체",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55666768&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55666768&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "61d6906c40ab8b57"
+    "unique_key": "40a46396055a50ee"
   },
   {
     "source": "saramin",
@@ -500,10 +368,10 @@
     "title": "Data Platform Engineer - 경력5년↑",
     "level": "5-7년",
     "location": "서울전체",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55666860&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55666860&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "df71e597fd7d25f6"
+    "unique_key": "0585bc070b001607"
   },
   {
     "source": "saramin",
@@ -511,10 +379,10 @@
     "title": "[앱개발] Java·JSP 정규직(신입,경력) 채용 - 신입·경력",
     "level": "5-7년",
     "location": "대전유성구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55759654&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55759654&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "be6021e9d740aeda"
+    "unique_key": "02f86aba3cd8296a"
   },
   {
     "source": "saramin",
@@ -522,10 +390,10 @@
     "title": "[대구]솔루션개발 개발자 채용[신입/경력사원] - 신입·경력",
     "level": "5-7년",
     "location": "대구수성구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55522356&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55522356&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "eba2ce5a31e84c09"
+    "unique_key": "0f2a2d3f718b8fa5"
   },
   {
     "source": "saramin",
@@ -533,10 +401,10 @@
     "title": "NICE인프라(주) 솔루션개발실 백엔드개발자 경력채용 - 경력 5~10년",
     "level": "5-7년",
     "location": "서울마포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55626799&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55626799&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "770544d779af8a9c"
+    "unique_key": "698e221af88cfb3c"
   },
   {
     "source": "saramin",
@@ -544,10 +412,10 @@
     "title": "[우리FIS] 26년 12월 개발 부문 경력 채용 - 경력 4~14년",
     "level": "5-7년",
     "location": "서울마포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718652&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718652&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "78729b5f457a4aa5"
+    "unique_key": "0ce13068e0515ae5"
   },
   {
     "source": "saramin",
@@ -555,725 +423,10 @@
     "title": "[한솔코에버] WEB 시스템 기반 개발/운영 - 경력 3~10년",
     "level": "5-7년",
     "location": "서울금천구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55755580&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=1ebbc4aa-d21c-4d70-8d92-a169c4ea810c",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55755580&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "3feda7c99ac3b466"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)위펀",
-    "title": "[CEO Staff] 풀스택 개발자 (JavaScript/TypeScript) - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55372385&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "f63bec653edca144"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)써로마인드",
-    "title": "[써로마인드] 풀스택 · 프론트엔드 · 백엔드 개발자 채용 - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울관악구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55541327&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "e44efe86cc542516"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)와탭랩스",
-    "title": "백엔드 개발자 - 경력 3~10년",
-    "level": "5-7년",
-    "location": "서울서초구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55570127&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "814f3561bee96589"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)와이톤",
-    "title": "백엔드 개발자 채용 - 경력 2~7년",
-    "level": "5-7년",
-    "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657685&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "36878edd7090c817"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)아이알큐더스",
-    "title": "백엔드/프론트엔드 개발자 (1년 이상 ~ 5년 이하) - 경력 1~5년",
-    "level": "5-7년",
-    "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55606889&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "b05125480074015d"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)티윈",
-    "title": "백엔드 개발자 채용 (상현역) - 경력 3~15년",
-    "level": "5-7년",
-    "location": "경기용인시",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55543788&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "42b6e602ea566983"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)티윈",
-    "title": "백엔드 개발자 채용 (마곡역) - 경력 3~15년",
-    "level": "5-7년",
-    "location": "서울강서구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55543819&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "fda7dabf318aa8af"
-  },
-  {
-    "source": "saramin",
-    "company": "스트라토",
-    "title": "백엔드 개발자 경력 채용 - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울서초구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55681104&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "ba680987e9fb7238"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)에스디파마",
-    "title": "의약품 유통 플랫폼·AI 서비스 개발자 채용 - 경력 2~5년",
-    "level": "5-7년",
-    "location": "경기남양주시",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55759244&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "5f0b8bfeb2457cac"
-  },
-  {
-    "source": "saramin",
-    "company": "하마인포(주)",
-    "title": "국가정보자원관리원(대전광주대구)운영/유지보수/구축 인력모집 - 신입·경력",
-    "level": "5-7년",
-    "location": "대구동구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705064&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "5809dd7f7be22915"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)와이코퍼레이션",
-    "title": "(신입/경력) 웹 개발 및 유지보수 담당자 채용 (대구 혁신도시) - 신입·경력",
-    "level": "5-7년",
-    "location": "대구동구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55538027&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "01acd88c45f96530"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)픽셀소프트웨어",
-    "title": "[픽셀소프트웨어] Backend 개발자 채용 (Github 필수) - 경력 2~5년",
-    "level": "5-7년",
-    "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55566546&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "ec692b269cf130c4"
-  },
-  {
-    "source": "saramin",
-    "company": "슈어테크 주식회사",
-    "title": "[홈슈어] 풀스택 개발자 (React·Spring Boot / 경력 3년 이상) - 경력 3~10년",
-    "level": "5-7년",
-    "location": "서울광진구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55704775&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "96146d2784797f2b"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)피비스",
-    "title": "AWS / Snowflake 데이터 엔지니어 경력 개발자 구인 - 신입·경력",
-    "level": "5-7년",
-    "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55759396&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "40d77d15db71a1fd"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)판옵티콘",
-    "title": "주식회사 판옵티콘 - 서비스 개발자(백엔드) 채용 - 경력 3~7년",
-    "level": "5-7년",
-    "location": "서울강서구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55773124&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "8d23d4e36b0b98de"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)아이스크림미디어",
-    "title": "[(주)아이스크림미디어] 풀스택(백엔드/프론트엔드) AI 개발자 - 경력 4~10년",
-    "level": "5-7년",
-    "location": "경기성남시 분당구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55544628&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "b149a0c5514bab35"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)한국네트웍스",
-    "title": "그룹사 유통시스템 운영/개발 - 경력 5~10년",
-    "level": "5-7년",
-    "location": "경기전체",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55547446&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "0868a07757c10b4e"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)드림어스컴퍼니",
-    "title": "콘텐츠 플랫폼 백엔드 개발(3년 이상) - 경력 3~8년",
-    "level": "5-7년",
-    "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648539&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "e3f823a84fcf0318"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)코리아인",
-    "title": "[국회의사당역/금융사] JAVA 기반 웹서비스 개발 및 운영자 모집 - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55654158&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "c23314c5af82ceb4"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)데이터스트림즈",
-    "title": "데이터 가상화 솔루션 개발자(Java) 경력직 채용 - 경력 1~7년",
-    "level": "5-7년",
-    "location": "경기성남시 분당구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718423&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "4992776ec48fe264"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)오상헬스케어",
-    "title": "[오상헬스케어] 의료기기 SW/HW 개발자 채용 (경력) - 경력 3~10년",
-    "level": "5-7년",
-    "location": "경기안양시 동안구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55457347&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "8007f12dd8ba61a1"
-  },
-  {
-    "source": "saramin",
-    "company": "엔에이치엔케이씨피",
-    "title": "[NHN KCP] 결제 서비스 백엔드 API 개발 담당 - 경력 5~8년",
-    "level": "5-7년",
-    "location": "서울구로구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55610493&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "537c542cf947e742"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)디오",
-    "title": "(주)디오 AX 플랫폼 백엔드 개발자 채용 - 경력7년↑",
-    "level": "5-7년",
-    "location": "서울강서구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55692877&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "1ac0e6f5c0cd45a2"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)키스템프그룹",
-    "title": "[강남/정규직/복리후생上] 유명 기업 웹 개발자 채용 - 경력 4~9년",
-    "level": "5-7년",
-    "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55735710&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "ff340b4b5bae8575"
-  },
-  {
-    "source": "saramin",
-    "company": "엔에이치엔(주)",
-    "title": "[NHN waplat] 와플랫 서비스 백엔드 개발 - 경력 3~10년",
-    "level": "5-7년",
-    "location": "경기성남시 분당구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55416633&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "17c670ff071baa1a"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)미니게이트",
-    "title": "[미니게이트] 미래기술연구소 프론트엔드 풀스텍 개발자 모집 - 경력 7~15년",
-    "level": "5-7년",
-    "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55547434&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "905cf52f778e9727"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)골드앤에스",
-    "title": "[시원스쿨] 백엔드(Back-End) 개발자 채용 - 경력 5~10년",
-    "level": "5-7년",
-    "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55543219&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "b05947ec5a0a2fb9"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)키다리스튜디오",
-    "title": "[다우키움 계열사] 백엔드 개발자 (6년 이상) - 경력6년↑",
-    "level": "5-7년",
-    "location": "서울성동구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55583153&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "4c3c35e6d0a0c248"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)키다리스튜디오",
-    "title": "[다우키움 계열사] 사내 정산 시스템 백엔드 개발자 (5년 이상) - 경력7년↑",
-    "level": "5-7년",
-    "location": "서울성동구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55677027&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "8f8d86d63b7e2b82"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)키다리스튜디오",
-    "title": "[다우키움 계열사] 웹 프론트 개발자 (7년 이상) - 경력7년↑",
-    "level": "5-7년",
-    "location": "서울성동구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55717966&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "3bb1369363934493"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)솔트룩스",
-    "title": "[솔트룩스] 클라우드 백엔드 개발자 채용(경력 5년 이상) - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울송파구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55451936&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "7bd3604c20c4c389"
-  },
-  {
-    "source": "saramin",
-    "company": "웹투게더(주)",
-    "title": "[Java/Spring/Vue]애플리케이션 아키텍트(AA) 경력 채용(정규직) - 경력 5~15년",
-    "level": "5-7년",
-    "location": "서울구로구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55341835&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "33a868e804ef1fca"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)다이퀘스트",
-    "title": "[다이퀘스트] AI 서비스 백엔드 개발자 - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울송파구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55524496&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "056eba453f9f7c07"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)사이버이메지네이션",
-    "title": "[사이버이메지네이션] 프로그램 개발자 모집 ( Java 등 ) - 경력 1~10년",
-    "level": "5-7년",
-    "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55591932&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "10881faf106f2aaa"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)바이브컴퍼니",
-    "title": "응용SW개발자 (경력 5년 이상) 채용 - 경력5년↑",
-    "level": "5-7년",
-    "location": "세종특별자치시",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55659619&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "1b28db7d42a55cb5"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)비트플래닛",
-    "title": "[코스닥 상장사] 수원 백엔드/웹개발 개발자 채용 - 경력 3~6년",
-    "level": "5-7년",
-    "location": "경기수원시 장안구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693334&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "048cd9311dc834ff"
-  },
-  {
-    "source": "saramin",
-    "company": "씨앤토트(주)",
-    "title": "소프트웨어 개발자 / AI 개발 / 솔루션 개발자 모집 (경력) - 경력 7~10년",
-    "level": "5-7년",
-    "location": "서울서초구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55261628&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "23812679e4a5dcaa"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)한컴위드",
-    "title": "[한컴위드] 통합인증 및 보안 솔루션 개발자 (경력) - 경력5년↑",
-    "level": "5-7년",
-    "location": "경기성남시 분당구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55670505&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "708863d05ada4ea6"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)네트콤",
-    "title": "경력 JAVA 개발자 모집(KT 파견근무) - 경력 3~10년",
-    "level": "5-7년",
-    "location": "서울서초구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55720014&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "04505aaff8e41b05"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)에스에이티",
-    "title": "기술연구소 웹 애플리케이션 소프트웨어 개발 팀원 모집 - 경력 5~10년",
-    "level": "5-7년",
-    "location": "경기군포시",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55727294&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=b28c4688-c238-468e-83c9-0e08a43a8849",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "4445a91901cadcd7"
-  },
-  {
-    "source": "saramin",
-    "company": "패스트레인(여신티켓)",
-    "title": "백엔드 개발자 - 경력 7~13년",
-    "level": "5-7년",
-    "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756617&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "51de6fd01445bbb1"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)포스텍",
-    "title": "[경력] AI 응용 S/W개발자 및 기술영업직 모집 - 경력 3~15년",
-    "level": "5-7년",
-    "location": "경남창원시 성산구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55273226&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "812c12c8839c2e41"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)파인원커뮤니케이션즈",
-    "title": "[파인원커뮤니케이션즈]Back-end 경력 개발자 채용 - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울금천구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55493721&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "03d6d5e9a44fd297"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)사람인에이치에스",
-    "title": "[코스닥상장 / IT기업] IoT 개발팀  AI 플랫폼·Agent 개발자 - 경력7년↑",
-    "level": "5-7년",
-    "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55599107&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "6d968fe80f0b8637"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)사람인에이치에스",
-    "title": "[계열사/정규직] 공공 SI 프로젝트 (AA) 개발자 채용 - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울동작구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55682851&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "0df31c20129dd94c"
-  },
-  {
-    "source": "saramin",
-    "company": "디에스글로벌 주식회사",
-    "title": "디에스글로벌(주) 커머스 백엔드 개발자 경력직 적극 채용중 - 경력 5~9년",
-    "level": "5-7년",
-    "location": "서울성동구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55734049&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "c86ef3b9fac3628f"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)디오티스",
-    "title": "IT 강소기업 서버 개발자 채용 - 경력 5~15년",
-    "level": "5-7년",
-    "location": "서울송파구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55734721&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "d0a50442b111e7be"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)아티언스",
-    "title": "[AX팀] AI 서비스 개발자 - 경력 3~5년",
-    "level": "5-7년",
-    "location": "서울마포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55563430&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "e34735b28516e5aa"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)인터엑스",
-    "title": "[울산] SDF 백엔드 개발자 - 신입·경력",
-    "level": "5-7년",
-    "location": "울산중구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55715721&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "bd620b169b212c27"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)엣지크로스",
-    "title": "AIoT 서비스 Backend Developer - 경력 3~10년",
-    "level": "5-7년",
-    "location": "서울금천구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55563390&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "42f00d498cda539c"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)엔터인",
-    "title": "Web ERP 개발자 (Java/Spring) 신입·주니어 모집 - 경력 2~5년",
-    "level": "5-7년",
-    "location": "대구수성구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55342908&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "2d0d528074b1d3ab"
-  },
-  {
-    "source": "saramin",
-    "company": "주식회사 도브러너",
-    "title": "[도브러너] Data Engineer - 경력 3~5년",
-    "level": "5-7년",
-    "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55352659&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "0970002a6bedec8b"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)엔투엠",
-    "title": "경력 AI 에이전트 & 웹 풀스택 개발자 채용 - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55415001&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "305f0df787fd971b"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)핀다",
-    "title": "[핀다] 백엔드 엔지니어 - 경력 4~8년",
-    "level": "5-7년",
-    "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55542241&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "04587b4e241f3073"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)클라비",
-    "title": "클라비 기술연구소 Backend 경력직 채용 공고 - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울송파구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55583993&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "d014d850fc7288f2"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)파워인포텍",
-    "title": "Java·Spring / React 개발자 모집 (경력) - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울금천구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55590449&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "7f4f6937c44d930c"
-  },
-  {
-    "source": "saramin",
-    "company": "보림정보시스템(주)",
-    "title": "웹개발(7년이상) 시스템 유지보수 경력직 채용 - 경력 7~10년",
-    "level": "5-7년",
-    "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55645523&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "5fe76e1bc355e694"
-  },
-  {
-    "source": "saramin",
-    "company": "티맵모빌리티(주)",
-    "title": "Client Engineer (Android) - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울전체",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55666568&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "3d38cd6feb01a8a5"
-  },
-  {
-    "source": "saramin",
-    "company": "넥스트증권(주)",
-    "title": "Backend Engineer(Platform) - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55685735&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "e24b80a1144525ef"
-  },
-  {
-    "source": "saramin",
-    "company": "메가존(주)",
-    "title": "제품 개발자 (Product Engineer, 백엔드) - 경력 1~5년",
-    "level": "5-7년",
-    "location": "경기과천시",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55692999&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "a72ede28e5a22c47"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)모렌소프트",
-    "title": "[SM] 공공기관(지자체) 홈페이지 유지관리 및 운영 개발자 - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울구로구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55577768&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "4b1ba405d3ca79e4"
-  },
-  {
-    "source": "saramin",
-    "company": "칵테일아이오(주)",
-    "title": "[칵테일아이오] 백엔드/서버 개발자 (5~15년) - 경력 5~15년",
-    "level": "5-7년",
-    "location": "서울강서구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55622229&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "7b501f0228b2057b"
-  },
-  {
-    "source": "saramin",
-    "company": "케이비드 주식회사",
-    "title": "케이비드(주) AI 서비스 기획자 채용 - 경력 4~10년",
-    "level": "5-7년",
-    "location": "서울구로구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55645151&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "c6c76837b4e7f66d"
-  },
-  {
-    "source": "saramin",
-    "company": "(주)헥코리아",
-    "title": "수자원 분야 시스템개발실 웹개발자 - 경력직 공개채용 - 경력 5~10년",
-    "level": "5-7년",
-    "location": "서울금천구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55742495&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "7c98da6e66a79460"
-  },
-  {
-    "source": "saramin",
-    "company": "베스핀글로벌(주)",
-    "title": "[베스핀글로벌] AI 개발자(경력) - 경력5년↑",
-    "level": "5-7년",
-    "location": "서울서초구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756634&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
-    "description": "",
-    "date_found": "2026-12-07",
-    "unique_key": "e81795d282c4f936"
+    "unique_key": "64c0b819aa54b91c"
   },
   {
     "source": "saramin",
@@ -1281,10 +434,659 @@
     "title": "SW개발자 채용(경력) - 경력 3~8년",
     "level": "5-7년",
     "location": "경기과천시",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55774789&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55774789&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e6deb36f-000f-41a2-bb57-63f942fb0366",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "8e88bbbab67e6fb2"
+    "unique_key": "462b59a57e0f7e50"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)위펀",
+    "title": "[CEO Staff] 풀스택 개발자 (JavaScript/TypeScript) - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울강남구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55372385&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "27f91f3018b0b99d"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)써로마인드",
+    "title": "[써로마인드] 풀스택 · 프론트엔드 · 백엔드 개발자 채용 - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울관악구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55541327&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "1f0be57e657bfe92"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)와탭랩스",
+    "title": "백엔드 개발자 - 경력 3~10년",
+    "level": "5-7년",
+    "location": "서울서초구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55570127&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "94026cb93bfcc8ce"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)와이톤",
+    "title": "백엔드 개발자 채용 - 경력 2~7년",
+    "level": "5-7년",
+    "location": "서울강남구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657685&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "b46bef8cb393d4fd"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)아이알큐더스",
+    "title": "백엔드/프론트엔드 개발자 (1년 이상 ~ 5년 이하) - 경력 1~5년",
+    "level": "5-7년",
+    "location": "서울영등포구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55606889&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "1e196fd5dd702c21"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)티윈",
+    "title": "백엔드 개발자 채용 (마곡역) - 경력 3~15년",
+    "level": "5-7년",
+    "location": "서울강서구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55543819&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "001e078fc3f62795"
+  },
+  {
+    "source": "saramin",
+    "company": "스트라토",
+    "title": "백엔드 개발자 경력 채용 - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울서초구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55681104&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "4c3a9d8c55f120d1"
+  },
+  {
+    "source": "saramin",
+    "company": "하마인포(주)",
+    "title": "국가정보자원관리원(대전광주대구)운영/유지보수/구축 인력모집 - 신입·경력",
+    "level": "5-7년",
+    "location": "대구동구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705064&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "bb0e17be78570ab4"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)와이코퍼레이션",
+    "title": "(신입/경력) 웹 개발 및 유지보수 담당자 채용 (대구 혁신도시) - 신입·경력",
+    "level": "5-7년",
+    "location": "대구동구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55538027&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "40826ebc41ebb27f"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)피비스",
+    "title": "AWS / Snowflake 데이터 엔지니어 경력 개발자 구인 - 신입·경력",
+    "level": "5-7년",
+    "location": "서울강남구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55759396&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "c55bddd0db6c23a6"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)판옵티콘",
+    "title": "주식회사 판옵티콘 - 서비스 개발자(백엔드) 채용 - 경력 3~7년",
+    "level": "5-7년",
+    "location": "서울강서구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55773124&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "8c39272890aa3a9c"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)아이스크림미디어",
+    "title": "[(주)아이스크림미디어] 풀스택(백엔드/프론트엔드) AI 개발자 - 경력 4~10년",
+    "level": "5-7년",
+    "location": "경기성남시 분당구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55544628&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "419fefbdd230053d"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)한국네트웍스",
+    "title": "그룹사 유통시스템 운영/개발 - 경력 5~10년",
+    "level": "5-7년",
+    "location": "경기전체",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55547446&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "951d4e5bc2539c9a"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)드림어스컴퍼니",
+    "title": "콘텐츠 플랫폼 백엔드 개발(3년 이상) - 경력 3~8년",
+    "level": "5-7년",
+    "location": "서울강남구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648539&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "20eafd8f3dce8392"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)코리아인",
+    "title": "[국회의사당역/금융사] JAVA 기반 웹서비스 개발 및 운영자 모집 - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울영등포구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55654158&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "3bd6b70f6afa5d99"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)데이터스트림즈",
+    "title": "데이터 가상화 솔루션 개발자(Java) 경력직 채용 - 경력 1~7년",
+    "level": "5-7년",
+    "location": "경기성남시 분당구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718423&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "e47f0dbe997c316e"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)오상헬스케어",
+    "title": "[오상헬스케어] 의료기기 SW/HW 개발자 채용 (경력) - 경력 3~10년",
+    "level": "5-7년",
+    "location": "경기안양시 동안구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55457347&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "a31e92e19848e370"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)한맥기술",
+    "title": "한맥가족 기술개발센터 인증서비스 개발자(경력직) 채용 - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울송파구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55520550&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "bf80883a5b815c03"
+  },
+  {
+    "source": "saramin",
+    "company": "엔에이치엔케이씨피",
+    "title": "[NHN KCP] 결제 서비스 백엔드 API 개발 담당 - 경력 5~8년",
+    "level": "5-7년",
+    "location": "서울구로구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55610493&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "bc76f7b08210750b"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)디오",
+    "title": "(주)디오 AX 플랫폼 백엔드 개발자 채용 - 경력7년↑",
+    "level": "5-7년",
+    "location": "서울강서구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55692877&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "9184cf3f99458523"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)키스템프그룹",
+    "title": "[강남/정규직/복리후생上] 유명 기업 웹 개발자 채용 - 경력 4~9년",
+    "level": "5-7년",
+    "location": "서울강남구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55735710&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "6a8e8f29a20f1c07"
+  },
+  {
+    "source": "saramin",
+    "company": "엔에이치엔(주)",
+    "title": "[NHN waplat] 와플랫 서비스 백엔드 개발 - 경력 3~10년",
+    "level": "5-7년",
+    "location": "경기성남시 분당구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55416633&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "4794e40c42b7cdf5"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)미니게이트",
+    "title": "[미니게이트] 미래기술연구소 프론트엔드 풀스텍 개발자 모집 - 경력 7~15년",
+    "level": "5-7년",
+    "location": "서울강남구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55547434&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "54ac1f05481549eb"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)솔트룩스",
+    "title": "[솔트룩스] 클라우드 백엔드 개발자 채용(경력 5년 이상) - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울송파구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55451936&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "e2679a12657ecc82"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)골드앤에스",
+    "title": "[시원스쿨] 백엔드(Back-End) 개발자 채용 - 경력 5~10년",
+    "level": "5-7년",
+    "location": "서울영등포구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55543219&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "bf6e4e9ad94721fd"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)키다리스튜디오",
+    "title": "[다우키움 계열사] 백엔드 개발자 (6년 이상) - 경력6년↑",
+    "level": "5-7년",
+    "location": "서울성동구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55583153&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "1f569e0a072dd288"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)키다리스튜디오",
+    "title": "[다우키움 계열사] 사내 정산 시스템 백엔드 개발자 (5년 이상) - 경력7년↑",
+    "level": "5-7년",
+    "location": "서울성동구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55677027&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "448c12bbdf3bf902"
+  },
+  {
+    "source": "saramin",
+    "company": "웹투게더(주)",
+    "title": "[Java/Spring/Vue]애플리케이션 아키텍트(AA) 경력 채용(정규직) - 경력 5~15년",
+    "level": "5-7년",
+    "location": "서울구로구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55341835&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "8758c9f841452e57"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)다이퀘스트",
+    "title": "[다이퀘스트] AI 서비스 백엔드 개발자 - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울송파구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55524496&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "da35f12ef739c09f"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)사이버이메지네이션",
+    "title": "[사이버이메지네이션] 프로그램 개발자 모집 ( Java 등 ) - 경력 1~10년",
+    "level": "5-7년",
+    "location": "서울영등포구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55591932&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "bd752581814faaa6"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)바이브컴퍼니",
+    "title": "응용SW개발자 (경력 5년 이상) 채용 - 경력5년↑",
+    "level": "5-7년",
+    "location": "세종특별자치시",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55659619&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "d4aaf976941014e1"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)비트플래닛",
+    "title": "[코스닥 상장사] 수원 백엔드/웹개발 개발자 채용 - 경력 3~6년",
+    "level": "5-7년",
+    "location": "경기수원시 장안구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693334&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "a8d491c20c9262c1"
+  },
+  {
+    "source": "saramin",
+    "company": "씨앤토트(주)",
+    "title": "소프트웨어 개발자 / AI 개발 / 솔루션 개발자 모집 (경력) - 경력 7~10년",
+    "level": "5-7년",
+    "location": "서울서초구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55261628&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "20c9344c30aecb6d"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)한컴위드",
+    "title": "[한컴위드] 통합인증 및 보안 솔루션 개발자 (경력) - 경력5년↑",
+    "level": "5-7년",
+    "location": "경기성남시 분당구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55670505&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "f675bb3e7526809b"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)에스에이티",
+    "title": "기술연구소 웹 애플리케이션 소프트웨어 개발 팀원 모집 - 경력 5~10년",
+    "level": "5-7년",
+    "location": "경기군포시",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55727294&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "4cddad89f4691e29"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)네트콤",
+    "title": "경력 JAVA 개발자 모집(KT 파견근무) - 경력 3~10년",
+    "level": "5-7년",
+    "location": "서울서초구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55720014&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "fcbd2b9effe40ac9"
+  },
+  {
+    "source": "saramin",
+    "company": "패스트레인(여신티켓)",
+    "title": "백엔드 개발자 - 경력 7~13년",
+    "level": "5-7년",
+    "location": "서울강남구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756617&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "812d15b72ef82ca6"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)포스텍",
+    "title": "[경력] AI 응용 S/W개발자 및 기술영업직 모집 - 경력 3~15년",
+    "level": "5-7년",
+    "location": "경남창원시 성산구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55273226&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "77bd453628a86e13"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)파인원커뮤니케이션즈",
+    "title": "[파인원커뮤니케이션즈]Back-end 경력 개발자 채용 - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울금천구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55493721&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "e2626ecbf77655cf"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)사람인에이치에스",
+    "title": "[코스닥상장 / IT기업] IoT 개발팀  AI 플랫폼·Agent 개발자 - 경력7년↑",
+    "level": "5-7년",
+    "location": "서울영등포구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55599107&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=e8f0d00b-b6c4-479f-a10e-c5c240117e60",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "f30b9eb4cbc356f7"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)사람인에이치에스",
+    "title": "[계열사/정규직] 공공 SI 프로젝트 (AA) 개발자 채용 - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울동작구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55682851&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "1112a345914e7463"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)디오티스",
+    "title": "IT 강소기업 서버 개발자 채용 - 경력 5~15년",
+    "level": "5-7년",
+    "location": "서울송파구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55734721&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "a4eb3c24126ec239"
+  },
+  {
+    "source": "saramin",
+    "company": "디에스글로벌 주식회사",
+    "title": "디에스글로벌(주) 커머스 백엔드 개발자 경력직 적극 채용중 - 경력 5~9년",
+    "level": "5-7년",
+    "location": "서울성동구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55734049&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "53978d4572021437"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)아티언스",
+    "title": "[AX팀] AI 서비스 개발자 - 경력 3~5년",
+    "level": "5-7년",
+    "location": "서울마포구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55563430&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "a37554204d79adfd"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)인터엑스",
+    "title": "[울산] SDF 백엔드 개발자 - 신입·경력",
+    "level": "5-7년",
+    "location": "울산중구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55715721&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "cac6bb1824a1aacd"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)엣지크로스",
+    "title": "AIoT 서비스 Backend Developer - 경력 3~10년",
+    "level": "5-7년",
+    "location": "서울금천구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55563390&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "f2144ae2f317fabe"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)엔투엠",
+    "title": "경력 AI 에이전트 & 웹 풀스택 개발자 채용 - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울영등포구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55415001&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "768be1f7829e6673"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)엔터인",
+    "title": "Web ERP 개발자 (Java/Spring) 신입·주니어 모집 - 경력 2~5년",
+    "level": "5-7년",
+    "location": "대구수성구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55342908&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "77ff1c3a588c852f"
+  },
+  {
+    "source": "saramin",
+    "company": "주식회사 도브러너",
+    "title": "[도브러너] Data Engineer - 경력 3~5년",
+    "level": "5-7년",
+    "location": "서울강남구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55352659&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "f00b731dad586c5d"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)핀다",
+    "title": "[핀다] 백엔드 엔지니어 - 경력 4~8년",
+    "level": "5-7년",
+    "location": "서울강남구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55542241&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "8f0c08a0dc0210e6"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)파워인포텍",
+    "title": "Java·Spring / React 개발자 모집 (경력) - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울금천구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55590449&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "3ec597ee8b8d81d4"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)클라비",
+    "title": "클라비 기술연구소 Backend 경력직 채용 공고 - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울송파구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55583993&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "57111411bd741b34"
+  },
+  {
+    "source": "saramin",
+    "company": "보림정보시스템(주)",
+    "title": "웹개발(7년이상) 시스템 유지보수 경력직 채용 - 경력 7~10년",
+    "level": "5-7년",
+    "location": "서울강남구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55645523&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "6fbb30131e908e91"
+  },
+  {
+    "source": "saramin",
+    "company": "티맵모빌리티(주)",
+    "title": "Client Engineer (Android) - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울전체",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55666568&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "01141b80ee304083"
+  },
+  {
+    "source": "saramin",
+    "company": "넥스트증권(주)",
+    "title": "Backend Engineer(Platform) - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울영등포구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55685735&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "e517883760d63403"
+  },
+  {
+    "source": "saramin",
+    "company": "메가존(주)",
+    "title": "제품 개발자 (Product Engineer, 백엔드) - 경력 1~5년",
+    "level": "5-7년",
+    "location": "경기과천시",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55692999&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "062c3b573821ee95"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)모렌소프트",
+    "title": "[SM] 공공기관(지자체) 홈페이지 유지관리 및 운영 개발자 - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울구로구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55577768&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "c23dd5ca6a047aae"
+  },
+  {
+    "source": "saramin",
+    "company": "칵테일아이오(주)",
+    "title": "[칵테일아이오] 백엔드/서버 개발자 (5~15년) - 경력 5~15년",
+    "level": "5-7년",
+    "location": "서울강서구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55622229&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "f58358f99c05e668"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)헥코리아",
+    "title": "수자원 분야 시스템개발실 웹개발자 - 경력직 공개채용 - 경력 5~10년",
+    "level": "5-7년",
+    "location": "서울금천구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55742495&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "5f23cf444e094aab"
   },
   {
     "source": "saramin",
@@ -1292,10 +1094,10 @@
     "title": "백엔드 개발자 (경력 5년 이상) - 경력5년↑",
     "level": "5-7년",
     "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55372288&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55372288&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "ecdaee4f96655bed"
+    "unique_key": "5803c9532274095e"
   },
   {
     "source": "saramin",
@@ -1303,10 +1105,10 @@
     "title": "AI Native QA 엔지니어 (테스트자동화/품질관리) - 경력5년↑",
     "level": "5-7년",
     "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55372370&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55372370&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "5ef70bdfaeea632e"
+    "unique_key": "e64f2dbc42779a97"
   },
   {
     "source": "saramin",
@@ -1314,10 +1116,10 @@
     "title": "[위프로커넥티드서비시즈인크] Talent Pool - Software Engineer - 경력 3~15년",
     "level": "5-7년",
     "location": "경기성남시 분당구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55585725&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55585725&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "e3819c50f7bb7e7c"
+    "unique_key": "1360d77dfd674fd8"
   },
   {
     "source": "saramin",
@@ -1325,10 +1127,10 @@
     "title": "(주)써로마인드 개발자 채용 Backend Developer - 경력5년↑",
     "level": "5-7년",
     "location": "서울관악구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55607164&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55607164&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "a243343e59cfe511"
+    "unique_key": "33cd3a46a80ec3d8"
   },
   {
     "source": "saramin",
@@ -1336,10 +1138,10 @@
     "title": "Java 개발자 (1년 이상) - 경력 2~5년",
     "level": "5-7년",
     "location": "서울강서구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55628716&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55628716&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "39d403a14f58ffb6"
+    "unique_key": "c3ad3f00ccb6c115"
   },
   {
     "source": "saramin",
@@ -1347,10 +1149,10 @@
     "title": "백엔드 시니어 개발자 채용 - 경력 4~20년",
     "level": "5-7년",
     "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55585340&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55585340&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "699cc6bff7608f06"
+    "unique_key": "46d83e72f69f3f7c"
   },
   {
     "source": "saramin",
@@ -1358,10 +1160,10 @@
     "title": "[TCCINS] 사내 AI 업무 플랫폼 개발 경력 채용 - 경력 5~10년",
     "level": "5-7년",
     "location": "서울중구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55649488&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55649488&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "00577badbf6668eb"
+    "unique_key": "822e1fd4c011f29f"
   },
   {
     "source": "saramin",
@@ -1369,10 +1171,10 @@
     "title": "[Remittance] 서버개발자 채용 - 경력5년↑",
     "level": "5-7년",
     "location": "서울영등포구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55757346&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55757346&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "b89c3d6ddbf0f979"
+    "unique_key": "b0f7106e16ba6af9"
   },
   {
     "source": "saramin",
@@ -1380,10 +1182,21 @@
     "title": "[웹개발] 웹 개발자(Java, JSP) 경력자 모집(경력 3년 ~ 6년) - 경력 3~5년",
     "level": "5-7년",
     "location": "서울중구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55669898&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55669898&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "730ec9c19b7808aa"
+    "unique_key": "7f088b236649c65d"
+  },
+  {
+    "source": "saramin",
+    "company": "나무에이엑스(주)",
+    "title": "클라우드/가상화 관리 시스템 백엔드 개발자 - 경력 6~20년",
+    "level": "5-7년",
+    "location": "서울강서구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55751911&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "f27c9d2619ca5130"
   },
   {
     "source": "saramin",
@@ -1391,10 +1204,21 @@
     "title": "[Hyconsoft] 백엔드/인프라 엔지니어 채용 - 경력5년↑",
     "level": "5-7년",
     "location": "서울강서구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55755469&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55755469&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "e5f8af9983344143"
+    "unique_key": "005c55772269d567"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)티윈",
+    "title": "백엔드 개발자 채용 (상현역) - 경력 3~15년",
+    "level": "5-7년",
+    "location": "경기용인시",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55543788&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "73b860b5d892e4de"
   },
   {
     "source": "saramin",
@@ -1402,10 +1226,10 @@
     "title": "GeoAI Platform Backend Engineer - 경력 4~10년",
     "level": "5-7년",
     "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55600102&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55600102&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "92526571a1daf527"
+    "unique_key": "b92e7aa593a2a841"
   },
   {
     "source": "saramin",
@@ -1413,10 +1237,10 @@
     "title": "백엔드 개발자 (사원~과장) - 경력 5~10년",
     "level": "5-7년",
     "location": "경기수원시 영통구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693674&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693674&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "3f178a737571d461"
+    "unique_key": "91e84d4356c2f964"
   },
   {
     "source": "saramin",
@@ -1424,10 +1248,10 @@
     "title": "백엔드 개발자 (경력) - 경력 3~10년",
     "level": "5-7년",
     "location": "서울강남구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55644091&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55644091&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "76842225c983d7b6"
+    "unique_key": "c0c12ed3b33c7b9a"
   },
   {
     "source": "saramin",
@@ -1435,10 +1259,65 @@
     "title": "MES (JAVA / Javascript) 개발자 모집 - 경력 3~5년",
     "level": "5-7년",
     "location": "서울금천구",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55344154&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=2fc1b3a3-965f-436b-88fd-7bccc847919b",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55344154&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
     "description": "",
     "date_found": "2026-12-07",
-    "unique_key": "5050a56b6f6e4ce8"
+    "unique_key": "75c67f919d225644"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)스몰티켓",
+    "title": "[자회사] AI Backend Engineer (경력 4년 이상) - 경력 4~10년",
+    "level": "5-7년",
+    "location": "서울강남구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55314113&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "b041b583ad0c03cb"
+  },
+  {
+    "source": "saramin",
+    "company": "주식회사 셈웨어",
+    "title": "[셈웨어] 풀스택 개발자 채용 - 경력5년↑",
+    "level": "5-7년",
+    "location": "서울금천구",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55701309&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "17f8225a73105d6c"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)에스디파마",
+    "title": "의약품 유통 플랫폼·AI 서비스 개발자 채용 - 경력 2~5년",
+    "level": "5-7년",
+    "location": "경기남양주시",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55759244&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "f136c0c2a2528df8"
+  },
+  {
+    "source": "saramin",
+    "company": "(주)지오앤",
+    "title": "[지오앤] 웹 개발 경력자 정규직 채용(세종) - 경력 5~15년",
+    "level": "5-7년",
+    "location": "세종특별자치시",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55436512&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "f5c621544c6239d4"
+  },
+  {
+    "source": "saramin",
+    "company": "신안종합리조트(주)",
+    "title": "[VB/C#/MSSQL/ERP] 웰리힐리파크 전산팀 경력직 정규직 채용 - 경력 3~10년",
+    "level": "5-7년",
+    "location": "강원횡성군",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55516283&location=ts&searchword=%EC%9E%90%EB%B0%94+%EB%B0%B1%EC%97%94%EB%93%9C&searchType=search&paid_fl=n&search_uuid=41f4fdc8-5ee3-47bf-8eda-8134dbc36cf5",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "92ce202ce318da25"
   },
   {
     "source": "greetinghr",
@@ -1483,6 +1362,50 @@
     "description": "",
     "date_found": "2026-12-07",
     "unique_key": "ad7f1b7eff4ca1e1"
+  },
+  {
+    "source": "greetinghr",
+    "company": "카카오페이",
+    "title": "[어시스턴트] 해외 결제 마케팅 업무 지원 - 신입",
+    "level": "5-7년",
+    "location": "신입",
+    "url": "https://kakaopay.career.greetinghr.com/ko/o/247682",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "403ef1887c304fc9"
+  },
+  {
+    "source": "greetinghr",
+    "company": "카카오페이",
+    "title": "[어시스턴트] 브랜드 마케팅 업무 지원 - 신입",
+    "level": "5-7년",
+    "location": "신입",
+    "url": "https://kakaopay.career.greetinghr.com/ko/o/247651",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "e468cd5c0cc384fa"
+  },
+  {
+    "source": "greetinghr",
+    "company": "카카오페이",
+    "title": "[어시스턴트] 대출 서비스 운영 지원 - 신입",
+    "level": "5-7년",
+    "location": "신입",
+    "url": "https://kakaopay.career.greetinghr.com/ko/o/247585",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "9ef091bd36da74ee"
+  },
+  {
+    "source": "greetinghr",
+    "company": "카카오페이",
+    "title": "[어시스턴트] 굿딜 서비스 운영 지원 - 신입",
+    "level": "5-7년",
+    "location": "신입",
+    "url": "https://kakaopay.career.greetinghr.com/ko/o/247583",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "ba0e4bc8662a2cde"
   },
   {
     "source": "greetinghr",
@@ -2235,6 +2158,17 @@
   {
     "source": "playwright",
     "company": "네이버",
+    "title": "[NAVER] AI 연구 엔지니어 (경력)모집 부서Tech모집 분야AI/ML모집 경력경력근로 조건정규모집 기간2026.12.07 ~ 2026.12.16",
+    "level": "5-7년",
+    "location": "",
+    "url": "https://recruit.navercorp.com/rcrt/list.do#n",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "40c513740be487ec"
+  },
+  {
+    "source": "playwright",
+    "company": "네이버",
     "title": "[NAVER] 네이버 사내 부속의원 물리치료사 (계약)모집 부서Corporate모집 분야Health Care모집 경력경력근로 조건계약모집 기간2026.12.04 ~ 2026.12.15",
     "level": "5-7년",
     "location": "",
@@ -2411,6 +2345,28 @@
   {
     "source": "playwright",
     "company": "네이버",
+    "title": "[NAVER CLOUD] Recruiting Coordinator (계약)모집 부서Corporate모집 분야채용운영모집 경력무관근로 조건계약모집 기간2026.12.07 ~ 2026.12.20",
+    "level": "5-7년",
+    "location": "",
+    "url": "https://recruit.navercorp.com/rcrt/list.do#n",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "ff477df7b1826013"
+  },
+  {
+    "source": "playwright",
+    "company": "네이버",
+    "title": "[NAVER Cloud] AI Factory 사업개발 및 세일즈 (경력)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.12.07 ~ 2026.12.23",
+    "level": "5-7년",
+    "location": "",
+    "url": "https://recruit.navercorp.com/rcrt/list.do#n",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "aae06e284c81d98f"
+  },
+  {
+    "source": "playwright",
+    "company": "네이버",
     "title": "[네이버웹툰] TW WEBTOON Lead (경력)모집 부서Service & Business모집 분야Content Development모집 경력경력근로 조건정규모집 기간2026.12.03 ~ 2026.12.27",
     "level": "5-7년",
     "location": "",
@@ -2433,6 +2389,28 @@
   {
     "source": "playwright",
     "company": "네이버클라우드",
+    "title": "[NAVER CLOUD] Recruiting Coordinator (계약)모집 부서Corporate모집 분야채용운영모집 경력무관근로 조건계약모집 기간2026.12.07 ~ 2026.12.20",
+    "level": "5-7년",
+    "location": "",
+    "url": "https://recruit.navercloudcorp.com/rcrt/list.do#n",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "0ef0dbb5687249a5"
+  },
+  {
+    "source": "playwright",
+    "company": "네이버클라우드",
+    "title": "[NAVER Cloud] AI Factory 사업개발 및 세일즈 (경력)모집 부서Service & Business모집 분야Business Development모집 경력경력근로 조건정규모집 기간2026.12.07 ~ 2026.12.23",
+    "level": "5-7년",
+    "location": "",
+    "url": "https://recruit.navercloudcorp.com/rcrt/list.do#n",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "e611f40f1f6d4ab5"
+  },
+  {
+    "source": "playwright",
+    "company": "네이버클라우드",
     "title": "[NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)모집 부서Tech모집 분야Data Center Engineering모집 경력경력근로 조건정규모집 기간2026.11.30 ~ 2026.12.16",
     "level": "5-7년",
     "location": "",
@@ -2440,6 +2418,28 @@
     "description": "",
     "date_found": "2026-12-07",
     "unique_key": "ff38c89f7449482c"
+  },
+  {
+    "source": "playwright",
+    "company": "네이버클라우드",
+    "title": "[NAVER Cloud] B2B AI 모델 사업개발 (체험형 인턴)모집 부서Service & Business모집 분야Business Development모집 경력신입근로 조건인턴모집 기간2026.12.07 ~ 2026.12.16",
+    "level": "5-7년",
+    "location": "",
+    "url": "https://recruit.navercloudcorp.com/rcrt/list.do#n",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "9f61010fb9c98f3c"
+  },
+  {
+    "source": "playwright",
+    "company": "네이버클라우드",
+    "title": "[NAVER Cloud] 한국어 LLM Agent 평가 및 연구 (체험형 인턴)모집 부서Tech모집 분야AI/ML모집 경력신입근로 조건인턴모집 기간2026.12.07 ~ 2026.12.16",
+    "level": "5-7년",
+    "location": "",
+    "url": "https://recruit.navercloudcorp.com/rcrt/list.do#n",
+    "description": "",
+    "date_found": "2026-12-07",
+    "unique_key": "c8dfdcbfcc53824c"
   },
   {
     "source": "playwright",
